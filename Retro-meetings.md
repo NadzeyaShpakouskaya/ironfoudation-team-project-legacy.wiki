@@ -10,5 +10,5 @@
 - B
 
 ## Action items
-- [x] Item 1
+- [x] Item 1 - owner @Nadzeya
 - [ ] Item 1
