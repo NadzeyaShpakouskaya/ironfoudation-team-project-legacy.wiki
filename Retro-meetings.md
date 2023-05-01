@@ -1,1 +1,14 @@
-TBD
+# Retro for Sprint #1 - Mon, May 1st, 2023
+
+## What went well?
+- A
+- B
+- C
+
+## What went not so good?
+- A
+- B
+
+## Action items
+- [ ] Item 1
+- [ ] Item 1
