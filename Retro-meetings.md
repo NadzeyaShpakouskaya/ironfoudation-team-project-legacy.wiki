@@ -10,5 +10,5 @@
 - B
 
 ## Action items
-- [ ] Item 1
+- [x] Item 1
 - [ ] Item 1
