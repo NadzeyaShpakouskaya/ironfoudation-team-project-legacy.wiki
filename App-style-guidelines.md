@@ -28,7 +28,7 @@
 
 - CardView elements: 10px
 
-### Icons
+### Icons and Images
 
 #### SF Symbols
 
