@@ -29,8 +29,7 @@
 
 ### Corner Radius
 
-- Main elements: Xpx
-- Secondary elements: Ypx
+- CardView elements: 10px
 
 ### Icon Set
 
