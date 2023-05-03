@@ -16,14 +16,11 @@
 
 ### Heading Fonts
 
-- Heading 1: Font Name, Size
-- Heading 2: Font Name, Size
-- Heading 3: Font Name, Size
+- Heading 1: Default font, Size 22
 
 ### Body Fonts
 
-- Body Text: Font Name, Size
-- Subheadings: Font Name, Size
+- Body: Default font, Size 18
 
 ## Other Design Elements
 
@@ -31,6 +28,13 @@
 
 - CardView elements: 10px
 
-### Icon Set
+### Icons
 
-- [Insert name of icon set here]
+#### SF Symbols
+
+- pawprint.fill
+- magnifyingglass
+- person.text.rectangle.fill
+- star
+- star.fill
+- plus.circle
