@@ -1,3 +1,16 @@
+# Stand up - 03 may 2023
+**Alex:**
+
+ - 
+ 
+**Nadia:** 
+
+ - 
+
+**Yulia:**
+
+ - 
+
 # Stand up - 02 may 2023
 **Alex:**
 
