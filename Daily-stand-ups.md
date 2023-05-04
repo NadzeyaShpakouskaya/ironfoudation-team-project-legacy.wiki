@@ -1,3 +1,21 @@
+# Stand up - 04 may 2023
+**Alex:**
+
+ - Creating the petowner model + attaching the viewmodel layer.
+ - Code review.
+ 
+**Nadia:** 
+
+ - Fixing yesterday's PR, creating the sitter model + viewmodel (checking the format in text fields).
+ - If the PR is reviewed quickly, I will create the main tab view.
+ - Code review.
+
+**Yulia:**
+
+ - Completing yesterday's PR, improving the markdown markup. In general, the goal is to finish the project documentation.
+ - Сomplete Dersim's task (from the review comment). 
+ - Code review
+
 # Stand up - 03 may 2023
 **Alex:**
 
