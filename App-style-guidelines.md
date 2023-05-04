@@ -38,3 +38,4 @@
 - star
 - star.fill
 - plus.circle
+- person.circle
