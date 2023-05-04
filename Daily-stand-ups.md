@@ -1,20 +1,32 @@
 # Stand up - 04 may 2023
-**Alex:**
+#### What did you do yesterday?
+- **Alex:**
+  - Was working on the pet owner model (draft).
+  - Code review.
+- **Nadia:** 
+   - Was working on PR# 26, 27 and issue #1.
+   - Code review.
+ - **Yulia:**
+   - Was working on PR's suggestions, improving the markdown markup.
+   - Сomplete Dersim's task (from the review comment). 
+   - Code review
 
- - Creating the petowner model + attaching the viewmodel layer.
- - Code review.
- 
-**Nadia:** 
+#### What will you do today?
+- **Alex:**
+  - Creating the petowner model + attaching the viewmodel layer.
+  - Code review.
+- **Nadia:** 
+  - Creating the sitter model + viewmodel (checking the format in text fields).
+  - If the PR is reviewed quickly, I will create the main tab view.
+  - Code review.
+- **Yulia:**
+  - Completing yesterday's PR, improving the markdown markup. In general, the goal is to finish the project documentation.
+  - Сomplete Dersim's task (from the review comment). 
+  - Code review
 
- - Fixing yesterday's PR, creating the sitter model + viewmodel (checking the format in text fields).
- - If the PR is reviewed quickly, I will create the main tab view.
- - Code review.
+**Blockers**
+- none
 
-**Yulia:**
-
- - Completing yesterday's PR, improving the markdown markup. In general, the goal is to finish the project documentation.
- - Сomplete Dersim's task (from the review comment). 
- - Code review
 
 # Stand up - 03 may 2023
 **Alex:**
