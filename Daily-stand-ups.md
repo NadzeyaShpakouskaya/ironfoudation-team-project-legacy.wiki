@@ -2,6 +2,7 @@
 #### Did yesterday:
 - **Alex:**
   - Was working on the pet owner model (draft).
+  - Added app style guidelines.
   - Code review.
 - **Nadia:** 
    - Was working on PR# 26, 27 and issue #1.
