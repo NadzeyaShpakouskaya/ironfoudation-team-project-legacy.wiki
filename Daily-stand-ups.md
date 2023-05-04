@@ -1,5 +1,5 @@
 # Stand up - 04 may 2023
-#### What did you do yesterday?
+#### Did yesterday:
 - **Alex:**
   - Was working on the pet owner model (draft).
   - Code review.
@@ -11,7 +11,7 @@
    - Сomplete Dersim's task (from the review comment). 
    - Code review
 
-#### What will you do today?
+#### Will do today:
 - **Alex:**
   - Creating the petowner model + attaching the viewmodel layer.
   - Code review.
@@ -24,7 +24,7 @@
   - Сomplete Dersim's task (from the review comment). 
   - Code review
 
-**Blockers**
+#### Blockers
 - none
 
 
