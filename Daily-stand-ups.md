@@ -1,3 +1,30 @@
+# Stand up - 05 may 2023
+#### Did yesterday:
+- **Alex:**
+  - Worked on an PetOwner model and studied the connection between view and model through view model.
+  - Code review.
+- **Nadia:** 
+   - Merged PR, started working on a Sitter model.
+   - Code review.
+ - **Yulia:**
+   - Worked on documentation for project. 
+   - Code review
+
+#### Will do today:
+- **Alex:**
+  - Creating the PetOwner model.
+  - Will edit model property constraints in the issues.
+  - Code review.
+- **Nadia:** 
+  - Creating a sitter model (find out testing possibilities)
+  - Code review.
+- **Yulia:**
+  - Finishing the project documentation. 
+  - Code review
+
+#### Blockers
+- none
+
 # Stand up - 04 may 2023
 #### Did yesterday:
 - **Alex:**
