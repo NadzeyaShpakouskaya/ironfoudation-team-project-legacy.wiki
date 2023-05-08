@@ -12,7 +12,7 @@
 
 #### Will do today:
 - **Alex:**
-  - Creating the PetOwner model.
+  - Creating PR with the PetOwner model.
   - Will edit model property constraints in the issues.
   - Code review.
 - **Nadia:** 
