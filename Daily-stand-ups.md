@@ -1,3 +1,30 @@
+# Stand up - 08 may 2023
+#### Did yesterday:
+- **Alex:**
+  - Worked on an PetOwner model and studied the connection between view and model through view model.
+  - Code review.
+- **Nadia:** 
+   - Merged PR, started working on main tabview for pet owner side.
+   - Code review.
+ - **Yulia:**
+   - Worked on documentation for project. 
+   - Code review
+
+#### Will do today:
+- **Alex:**
+  - Creating the PetOwner model.
+  - Will edit model property constraints in the issues.
+  - Code review.
+- **Nadia:** 
+  - Merged PR with "Create main tabview for pet owner side".
+  - Code review.
+- **Yulia:**
+  - Merged PR with documentation. 
+  - Code review
+
+#### Blockers
+- none
+
 # Stand up - 05 may 2023
 #### Did yesterday:
 - **Alex:**
