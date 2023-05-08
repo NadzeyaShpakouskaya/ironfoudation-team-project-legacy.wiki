@@ -1,5 +1,26 @@
 ## Sprints
 
+
+### Sprint #2
+
+**Date:** 08.05.23 - 12.05.23
+
+**MVP:** User as a pet owner can see the list of pet sitters, check the detailed information about selected pet sitter, and add personal information to the profile section.
+
+**Story points:** 17
+
+
+**Planned tasks for the sprint:**
+
+1. [Сreate project documentation.](https://github.com/ios-course/ironfoudation-team-project/issues/14) - 2 SP
+2. [Create Main TabView for pet owner](https://github.com/ios-course/ironfoudation-team-project/issues/11) - 2 SP
+3. [Create Sitter Model with doc comments and without tests](https://github.com/ios-course/ironfoudation-team-project/issues/19) - 2 SP
+4. [Create PetOwner Model with doc comments and without tests](https://github.com/ios-course/ironfoudation-team-project/issues/20) - 2 SP
+5. [Create screen Pet Owner Profile for TabView](https://github.com/ios-course/ironfoudation-team-project/issues/15) - 3 SP
+6. [Create View to show a list of sitters](https://github.com/ios-course/ironfoudation-team-project/issues/16) - 3 SP
+7. [Create detailed petSitter View](https://github.com/ios-course/ironfoudation-team-project/issues/13) - 3 SP
+
+
 ***
 
 
