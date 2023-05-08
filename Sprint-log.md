@@ -3,7 +3,9 @@
 
 ### Sprint #2
 
-**Date:** 08.05.23 - 12.05.23
+**Start date:** 08.05.23, 10.00 GMT+3
+
+**End date:** 15.05.23, 10.00 GMT+3
 
 **MVP:** User as a pet owner can see the list of pet sitters, check the detailed information about selected pet sitter, and add personal information to the profile section.
 
@@ -26,7 +28,9 @@
 
 ### Sprint #1
 
-**Date:** 01.05.23 - 05.05.23
+**Start date:** 01.05.23, 12.00 GMT+3
+
+**End date:** 08.05.23, 10.00 GMT+3
 
 **MVP:** User as a pet owner can see the list of pet sitters, check the detailed information about selected pet sitter, and add personal information to the profile section.
 
