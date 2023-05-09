@@ -1,3 +1,30 @@
+# Stand up - 09 may 2023
+#### Did yesterday:
+- **Alex:**
+  - Created and merged PR PetOwner Model based on #20 issue
+  - Code review.
+- **Nadia:** 
+   - Created and merged PR sitter model based on #19 issue and main tabview for pet owner side based on #11 issue
+   - Code review.
+ - **Yulia:**
+   - Worked on documentation for project. 
+   - Code review
+
+#### Will do today:
+- **Alex:**
+  - Creating PR with the PetOwner profile for tab view.
+  - Code review.
+- **Nadia:** 
+  - Creating PR with view with list of petsitters
+  - Creating PR with row view for petsitter
+  - Code review.
+- **Yulia:**
+  - Creating PR with view model for detailed petsitter info
+  - Code review
+
+#### Blockers
+- none
+
 # Stand up - 08 may 2023
 #### Did yesterday:
 - **Alex:**
