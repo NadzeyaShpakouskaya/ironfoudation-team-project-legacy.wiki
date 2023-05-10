@@ -1,23 +1,27 @@
+## Retro for Sprint #1 - Mon, May 17st, 2023
+[Link](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log#sprint-1) for the sprint description.
+
+### What went well?
+- 
+
+### What went not so good?
+- 
+### Action items
+- [ ] Item template
+
 ## Notes for the next retro:
 You are free to add any of your thoughts regarding the current sprint to discuss them during the next **Retro**.
 
 Nadia:
-- Not clear description for issues.
-- Long review process for the documentation (split into separate subtasks (?), initiate meeting and discuss it together).
-- Discuss templates for PR and issue.
+- 
 
 Alex:
-- More time should be allocated for tasks that one has not previously encountered (when additional documentation needs to be studied).
-- Should try to break down tasks into subtasks more effectively when adding them to the common backlog.
-- Ask for help from the team to initiate a group call if you're starting to lag behind in completing a task.
-- Discuss templates for PR and issue.
+- 
 
 Yulia:
-- Planning, structuring, breaking down larger tasks into sub-tasks.
-- Improve estimation and consider introducing re-estimation after a certain number of sprints.
+- 
 
 ***
-
 
 ## Retro for Sprint #1 - Mon, May 10st, 2023
 [Link](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log#sprint-1) for the sprint description.
@@ -35,3 +39,20 @@ Yulia:
 - [ ] Templates for PR and issue - Discuss templates for PR and issue. Issue description needs to be more detailed - at sprint planning, model the situation on creating issues in more detail choose an approach look at the task from both sides from the user side and from the developer side. Templates should be created in the team's GitHub repository.
 - [ ] Team rule - Add a new team rule to the wiki: "If you are stuck on a task, write in Slack and initiate a call to avoid blocking the team. If a task turns out to be complex and only a part is completed, open additional issues for each separate piece, and estimate the completed piece of the task as the initial story points for the existing issue."
 
+## Notes for the next retro:
+You are free to add any of your thoughts regarding the current sprint to discuss them during the next **Retro**.
+
+Nadia:
+- Not clear description for issues.
+- Long review process for the documentation (split into separate subtasks (?), initiate meeting and discuss it together).
+- Discuss templates for PR and issue.
+
+Alex:
+- More time should be allocated for tasks that one has not previously encountered (when additional documentation needs to be studied).
+- Should try to break down tasks into subtasks more effectively when adding them to the common backlog.
+- Ask for help from the team to initiate a group call if you're starting to lag behind in completing a task.
+- Discuss templates for PR and issue.
+
+Yulia:
+- Planning, structuring, breaking down larger tasks into sub-tasks.
+- Improve estimation and consider introducing re-estimation after a certain number of sprints.
