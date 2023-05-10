@@ -6,6 +6,11 @@ Nadia:
 - long review process for the documentation (split into separate subtasks (?), initiate meeting and discuss it together )
 - discuss templates for PR and issue
 
+Alex:
+- More time should be allocated for tasks that one has not previously encountered (when additional documentation needs to be studied).
+- Should try to break down tasks into subtasks more effectively when adding them to the common backlog.
+- Discuss templates for PR and issue.
+
 ***
 
 
