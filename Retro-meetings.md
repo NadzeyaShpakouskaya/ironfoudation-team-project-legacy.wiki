@@ -13,13 +13,10 @@
 You are free to add any of your thoughts regarding the current sprint to discuss them during the next **Retro**.
 
 Nadia:
-- 
 
 Alex:
-- 
 
 Yulia:
-- 
 
 ***
 
