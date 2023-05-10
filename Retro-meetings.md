@@ -9,6 +9,7 @@ Nadia:
 Alex:
 - More time should be allocated for tasks that one has not previously encountered (when additional documentation needs to be studied).
 - Should try to break down tasks into subtasks more effectively when adding them to the common backlog.
+- Ask for help from the team to initiate a group call if you're starting to lag behind in completing a task.
 - Discuss templates for PR and issue.
 
 ***
