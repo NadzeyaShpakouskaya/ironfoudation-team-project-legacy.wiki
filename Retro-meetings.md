@@ -2,15 +2,19 @@
 You are free to add any of your thoughts regarding the current sprint to discuss them during the next **Retro**.
 
 Nadia:
-- not clear description for issues
-- long review process for the documentation (split into separate subtasks (?), initiate meeting and discuss it together )
-- discuss templates for PR and issue
+- Not clear description for issues.
+- Long review process for the documentation (split into separate subtasks (?), initiate meeting and discuss it together).
+- Discuss templates for PR and issue.
 
 Alex:
 - More time should be allocated for tasks that one has not previously encountered (when additional documentation needs to be studied).
 - Should try to break down tasks into subtasks more effectively when adding them to the common backlog.
 - Ask for help from the team to initiate a group call if you're starting to lag behind in completing a task.
 - Discuss templates for PR and issue.
+
+Yulia:
+- Planning, structuring, breaking down larger tasks into sub-tasks.
+- Improve estimation and consider introducing re-estimation after a certain number of sprints.
 
 ***
 
@@ -19,14 +23,15 @@ Alex:
 [Link](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log#sprint-1) for the sprint description.
 
 ### What went well?
-- A
-- B
-- C
+- Teamwork, specifically communication in the aspects of code review, discussing issues, and assisting team members with potential blockers.
+- Creating comprehensive documentation both for the project itself and for the team's working procedures
+- Successfully merged the first pull requests.
 
 ### What went not so good?
-- A
-- B
+- We were missing a template that could be used to create issues and pull requests.
+- It would be great to initiate additional meetings more actively to address potential blockers.
 
 ### Action items
-- [x] Item 1 - owner @Nadzeya
-- [ ] Item 1
+- [ ] Templates for PR and issue - Discuss templates for PR and issue. Issue description needs to be more detailed - at sprint planning, model the situation on creating issues in more detail choose an approach look at the task from both sides from the user side and from the developer side. Templates should be created in the team's GitHub repository.
+- [ ] Team rule - Add a new team rule to the wiki: "If you are stuck on a task, write in Slack and initiate a call to avoid blocking the team. If a task turns out to be complex and only a part is completed, open additional issues for each separate piece, and estimate the completed piece of the task as the initial story points for the existing issue."
+
