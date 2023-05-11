@@ -1,3 +1,63 @@
+# Stand up - 11 May 2023
+
+#### Did yesterday:
+- **Nadia:** 
+   - Was working on issue #16 (sitter ViewModel for card view) and opened PR#38.
+   - Update Wiki pages.
+   - Code review.
+ - **Yulia:**
+   - Was working on project documentation. 
+   - Code review
+
+#### Will do today:
+- **Nadia:** 
+  - Refactor the code PR #38.
+  - Work on ViewModel for Sitter List View.
+  - Code review.
+- **Yulia:**
+  - CWas working on project documentation. 
+  - Code review
+
+- **Alex:**
+  - Sick leave.
+
+
+#### Blockers
+- none
+***
+
+# Stand up - 10 May 2023
+#### Did yesterday:
+- **Alex:**
+  - Was working on  issue #15
+  - Code review.
+- **Nadia:** 
+   - Created the first PR for issue #16
+   - Code review.
+ - **Yulia:**
+   - Was working on project documentation. 
+   - Code review
+
+#### Will do today:
+- **Alex:**
+  - Continue work on  issue #15.
+  - Code review.
+- **Nadia:** 
+  - Creating PR with view with list of petsitters
+  - Creating PR with row view for petsitter
+  - Code review.
+- **Yulia:**
+  - Creating PR with view model for detailed petsitter info
+  - Refactoring the project documentation.
+  - Code review.
+
+#### Blockers
+- none
+
+
+***
+
+
 # Stand up - 09 may 2023
 #### Did yesterday:
 - **Alex:**
