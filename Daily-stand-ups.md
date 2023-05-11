@@ -15,7 +15,8 @@
   - Work on ViewModel for Sitter List View.
   - Code review.
 - **Yulia:**
-  - CWas working on project documentation. 
+  - Continue work on project documentation. 
+  - Create a View Model for a detailed petsitter view.
   - Code review
 
 - **Alex:**
