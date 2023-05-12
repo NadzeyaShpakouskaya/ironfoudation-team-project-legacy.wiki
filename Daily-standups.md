@@ -1,3 +1,27 @@
+# Stand up - 12 May 2023
+
+#### Did yesterday:
+- **Nadia:** 
+   - Was working on issue #16, refactoring code of PR#38.
+   - Update Wiki pages.
+   - Code review.
+ - **Yulia:**
+   - Was working on project documentation, and merged PR. 
+   - Code review
+
+#### Will do today:
+- **Nadia:** 
+  - Continue work on issue #16 and open PR forViewModel for Sitter  Card View.
+  - Code review (if needed).
+- **Yulia:**
+  - Create a View Model for a detailed petsitter view and open PR.
+  - Code review (if needed).
+
+- **Alex:**
+  - Sick leave.
+
+***
+
 # Stand up - 11 May 2023
 
 #### Did yesterday:
