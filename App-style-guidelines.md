@@ -27,7 +27,7 @@
 ### Strokes
 - border stroke: 12.0
 
-### Icons and Images
+## Icons and Images
 
 #### SF Symbols
 
@@ -39,5 +39,5 @@
 - plus.circle
 - person.circle
 
-#### UI Elements size
+### UI Elements size
 - avatar image size - 80x80, cropped as Circle.
