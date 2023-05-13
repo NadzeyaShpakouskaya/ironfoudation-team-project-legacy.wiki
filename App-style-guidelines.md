@@ -12,21 +12,20 @@
 - Text color: ![whiteCustom](https://placehold.co/40x15/FBFBFB/FBFBFB.png) `whiteCustom = Color(red: 251/255, green: 251/255, blue: 251/255)`
 - Dark purple color: ![purpleDark](https://placehold.co/40x15/744B74/744B74.png) `purpleDark = Color(red: 116/255, green: 75/255, blue: 116/255)`
 
-## Fonts and Sizes
+## Fonts and Sizes:
 
-### Heading Fonts
-
-- Heading 1: Default font, Size 22
-
-### Body Fonts
-
+- Heading: Default font, Size 22
 - Body: Default font, Size 18
+- Footnote: Default font, Size 14
 
 ## Other Design Elements
 
 ### Corner Radius
 
 - CardView elements: 10px
+
+### Strokes
+- border stroke: 12.0
 
 ### Icons and Images
 
@@ -39,3 +38,6 @@
 - star.fill
 - plus.circle
 - person.circle
+
+#### UI Elements size
+- avatar image size - 80x80, cropped as Circle.
