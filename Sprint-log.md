@@ -24,7 +24,7 @@
 
 **End date:** 15.05.23, 10.00 GMT+3
 
-**MVP:** User as a pet owner can see the list of pet sitters, check the detailed information about selected pet sitter, and add personal information to the profile section.
+**Main goal:** User as a pet owner can see the list of pet sitters, check the detailed information about selected pet sitter, and add personal information to the profile section.
 
 **Story points:** 17
 
@@ -49,7 +49,7 @@
 
 **End date:** 08.05.23, 10.00 GMT+3
 
-**MVP:** User as a pet owner can see the list of pet sitters, check the detailed information about selected pet sitter, and add personal information to the profile section.
+**Main goal:** User as a pet owner can see the list of pet sitters, check the detailed information about selected pet sitter, and add personal information to the profile section.
 
 **Description:** 
 
