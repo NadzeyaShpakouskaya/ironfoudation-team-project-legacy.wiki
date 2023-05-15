@@ -1,5 +1,22 @@
 ## Sprints
 
+### Sprint #3
+
+**Start date:** 15.05.23, 10.00 GMT+3
+
+**End date:** 22.05.23, 10.00 GMT+3
+
+
+**Story points:** 
+
+
+**Planned tasks for the sprint:**
+
+1. 
+
+
+
+***
 
 ### Sprint #2
 
