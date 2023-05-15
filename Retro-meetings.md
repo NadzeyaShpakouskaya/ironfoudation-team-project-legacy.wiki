@@ -5,6 +5,8 @@
 You are free to add any of your thoughts regarding the current sprint to discuss them during the next **Retro**.
 
 Nadia:
+- I did not discuss with the team the changes in App Style Guideline (added font size, border stroke, etc.)
+- problem with estimation and modeling the process of working on issues. We still lack detailed task descriptions to help us more accurately model the workflow.
 
 Alex:
 
