@@ -1,3 +1,55 @@
+# Stand up - 16 May 2023
+
+#### Did yesterday:
+- **Nadia:** 
+   - Refactored code from pr #42 and merged it
+   - Started work on the last part of issue #16, create list of sitter and view model for it
+   - Code review pr #47
+ - **Yulia:**
+   - Create a View Model for a detailed petsitter view.
+ - **Alex:**
+   - Create pr #47
+   - Code review, if needed.
+ 
+
+#### Will do today:
+- **Nadia:** 
+  - Open pr #48 and waiting for reviews, make changes, if needed.
+  - Code review, if needed.
+  - Update the issue descriptions
+- **Yulia:**
+  - Code review .
+  - Create a View Model for a detailed petsitter view and open PR.
+- **Alex:**
+  - Improve code and solve weak places in pr #48 
+  - Code review, if needed.
+
+***
+
+# Stand up - 15 May 2023
+
+#### Did yesterday:
+- **Nadia:** 
+   - Was working on issue #16, opened pr #42
+   - Discuss with Yulia tasks for next sprint
+ - **Yulia:**
+   - Merged PR with documentation.
+   - Code review
+- **Alex:**
+   - sick day
+
+#### Will do today:
+- **Nadia:** 
+  - Refactoring code from pr #42
+  - Code review, if needed
+- **Yulia:**
+  - Create a View Model for a detailed petsitter view.
+  - Code review (if needed).
+- **Alex:**
+  - Create pr based on issue #15
+
+***
+
 # Stand up - 12 May 2023
 
 #### Did yesterday:
