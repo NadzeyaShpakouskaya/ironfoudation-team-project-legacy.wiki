@@ -5,8 +5,11 @@
 You are free to add any of your thoughts regarding the current sprint to discuss them during the next **Retro**.
 
 Nadia:
+- We have a big improvement in the number of finished tasks despite on sick leave of one team member.
+- Enjoy our meetings, I hope everyone has the same feelings, if problems or discussions arise, we can handle it and find the solution.
 - I did not discuss with the team the changes in App Style Guideline (added font size, border stroke, etc.)
-- problem with estimation and modeling the process of working on issues. We still lack detailed task descriptions to help us more accurately model the workflow.
+- Still have a problem with estimation and modeling the process of working on issues. 
+- Our issues are too big, they should be split into small issues that are easier to understand and complete.
 
 Alex:
 
