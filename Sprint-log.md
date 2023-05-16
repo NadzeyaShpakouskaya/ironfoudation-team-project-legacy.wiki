@@ -6,13 +6,14 @@
 
 **End date:** 22.05.23, 10.00 GMT+3
 
+**Main goal:** The user as a pet owner can see the list of pet sitters, check the detailed information about selected pet sitter, and add personal information to the profile section.
+
 
 **Story points:** 
 
 
 **Planned tasks for the sprint:**
-
-1. 
+[link](https://github.com/ios-course/ironfoudation-team-project/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+%233%22)
 
 
 
