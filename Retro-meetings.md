@@ -19,11 +19,17 @@ Yulia:
 
 
 ### What went well?
-- 
+- Довольны коммуникацией, во втором спринте несмотря на болезнь закрыли больше задач
+- Начали думать и анализировать, прорабатывать ишью, учитывать мелкие подзадачи
 ### What went not so good?
-- 
+- Брали очень комплексные задачи не учитывали ресурсы под задачи, детально не прорабатывали, небольшие задачи оказывались комплексными, проблемы декомпозиции
+- Параллелизм в работе
+- Нужно думать про спринт а не просто сидеть и думать о своей ишью
+- не закрыли цель спринта
 ### Action items
-- [ ] Item template
+- [ ] ввести правило по задачам - нужно доп обсуждение все команды, продукт овнер следить за описанием задачи, помечать или обсудить в слаке - я посмотрел ишью ок доработки описания не нужны, ишью важно это не просто раплывчатое описание. Вся коммуникация на борде. Со след спринта PO каждый день х времени смотрит бэклог - хватает ли задач, приоритеты задач, важные задачи для след спринта все ли понятно в них, если нет то фасилицируется доп обсуждение в слаке - @Yulia, start with the next sprint 22 may 2023
+- [ ] Помечать в вики дейликах кол-во закрытых задач - @Alex, deadline: 22 may 2023
+- [ ] [Templates for PR and issue](https://github.com/ios-course/ironfoudation-team-project/issues/39). - @Nadia, deadline: 25 may 2023
 
 ***
 
@@ -40,9 +46,9 @@ Yulia:
 - It would be great to initiate additional meetings more actively to address potential blockers.
 
 ### Action items
-- [ ] [Templates for PR and issue](https://github.com/ios-course/ironfoudation-team-project/issues/39).
-- [ ] Add team rules to [Wiki](https://github.com/ios-course/ironfoudation-team-project/wiki/About-team).
-- [ ] Add a new team rule to the wiki: "If you are stuck on a task, write in Slack and initiate a call to avoid blocking the team. If a task turns out to be complex and only a part is completed, open additional issues for each separate piece, and estimate the completed piece of the task as the initial story points for the existing issue."
+- [x] [Templates for PR and issue](https://github.com/ios-course/ironfoudation-team-project/issues/39).
+- [x] Add team rules to [Wiki](https://github.com/ios-course/ironfoudation-team-project/wiki/About-team).
+- [x] Add a new team rule to the wiki: "If you are stuck on a task, write in Slack and initiate a call to avoid blocking the team. If a task turns out to be complex and only a part is completed, open additional issues for each separate piece, and estimate the completed piece of the task as the initial story points for the existing issue."
 
 ### Notes to discuss:
 
