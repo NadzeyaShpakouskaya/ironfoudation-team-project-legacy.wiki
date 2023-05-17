@@ -12,6 +12,7 @@ Nadia:
 - Our issues are too big, they should be split into small issues that are easier to understand and complete.
 
 Alex:
+- We need to assess why the first sprints were not completed.
 
 Yulia:
 
