@@ -7,21 +7,17 @@
 ### What went well?
 - We have a big improvement in the number of finished tasks despite on sick leave of one team member.
 - Enjoy our meetings, I hope everyone has the same feelings, if problems or discussions arise, we can handle it and find the solution.
-- Довольны коммуникацией, во втором спринте несмотря на болезнь закрыли больше задач
-- Начали думать и анализировать, прорабатывать ишью, учитывать мелкие подзадачи
+- Started analyzing, working through the issue, taking into account minor subtasks.
 ### What went not so good?
 - I did not discuss with the team the changes in App Style Guideline (added font size, border stroke, etc.)
 - Still have a problem with estimation and modeling the process of working on issues. 
 - Our issues are too big, they should be split into small issues that are easier to understand and complete.
-- We need to assess why the first sprints were not completed.
 - We need to figure out what is preventing us from meeting release deadlines. Everyone should express their views on this problem.
-- Брали очень комплексные задачи не учитывали ресурсы под задачи, детально не прорабатывали, небольшие задачи оказывались комплексными, проблемы декомпозиции
-- Параллелизм в работе
-- Нужно думать про спринт а не просто сидеть и думать о своей ишью
-- не закрыли цель спринта
+- Perseverance in working on tasks, if free time appears, one should always occupy oneself with other tasks.
+- Previous sprints are not closed.
 ### Action items
-- [ ] ввести правило по задачам - нужно доп обсуждение все команды, продукт овнер следить за описанием задачи, помечать или обсудить в слаке - я посмотрел ишью ок доработки описания не нужны, ишью важно это не просто раплывчатое описание. Вся коммуникация на борде. Со след спринта PO каждый день х времени смотрит бэклог - хватает ли задач, приоритеты задач, важные задачи для след спринта все ли понятно в них, если нет то фасилицируется доп обсуждение в слаке - @Yulia, start with the next sprint 22 may 2023
-- [ ] Помечать в вики дейликах кол-во закрытых задач - @Alex, deadline: 22 may 2023
+- [ ] From the next sprint onwards, the Product Owner reviews the backlog daily to assess task availability, task priorities, and important tasks for the upcoming sprint. If there are any uncertainties or clarifications needed, additional discussions are facilitated in Slack. - @Yulia, start with the next sprint 22 may 2023
+- [ ] To mark the number of closed tasks in the Daily standups wiki - @Alex, deadline: 22 may 2023
 - [ ] [Templates for PR and issue](https://github.com/ios-course/ironfoudation-team-project/issues/39). - @Nadia, deadline: 25 may 2023
 
 ***
