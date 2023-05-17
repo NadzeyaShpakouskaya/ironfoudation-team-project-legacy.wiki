@@ -1,3 +1,29 @@
+# Stand up - 17 May 2023
+
+#### Did yesterday:
+- **Nadia:** 
+   - opened pr #48 and made requested changes
+   - updated the issue descriptions
+ - **Yulia:**
+   - 
+ - **Alex:**
+   - Solve problems in pr #47
+   - Code review, if needed.
+ 
+
+#### Will do today:
+- **Nadia:** 
+  - merge pr #48 and close issue #16
+  - code review, if needed.
+  - work on issue #39
+- **Yulia:**
+  - 
+- **Alex:**
+  - merge pr #47 and close issue #15
+  - Code review, if needed.
+
+***
+
 # Stand up - 16 May 2023
 
 #### Did yesterday:
