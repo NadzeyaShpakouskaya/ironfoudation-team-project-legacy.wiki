@@ -5,7 +5,8 @@
    - opened pr #48 and made requested changes
    - updated the issue descriptions
  - **Yulia:**
-   - 
+   - Was working on issue #13, refactoring code. Prepare PR.
+   - Code review.
  - **Alex:**
    - Solve problems in pr #47
    - Code review, if needed.
@@ -17,7 +18,8 @@
   - code review, if needed.
   - work on issue #39
 - **Yulia:**
-  - 
+  - Continue work on issue #13 and open PR for it.
+  - Code review.
 - **Alex:**
   - merge pr #47 and close issue #15
   - Code review, if needed.
