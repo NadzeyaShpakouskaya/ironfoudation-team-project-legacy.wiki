@@ -9,7 +9,7 @@
 **Main goal:** The user as a pet owner can see the list of pet sitters, check the detailed information about selected pet sitter, and add personal information to the profile section.
 
 
-**Story points:** 
+**Story points:** 16
 
 
 **Planned tasks for the sprint:**
