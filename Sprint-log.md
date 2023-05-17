@@ -47,12 +47,16 @@
 
 **Main goal:** User as a pet owner can see the list of pet sitters, check the detailed information about selected pet sitter, and add personal information to the profile section.
 
+**Main goal status:** Failed.
+
 **Description:** 
 
-**Story points:** 20
+**Story points planned:** 20
+
+**Story points done:** 2
 
 **Planned tasks for sprint:**
-
+[Tasks for Sprint#1](https://github.com/ios-course/ironfoudation-team-project/issues?q=milestone%3A%22Sprint+%231%22+)
 ***
 
 ### Sprint #0
