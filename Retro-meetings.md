@@ -1,27 +1,17 @@
 ## Retro for Sprint #2 - Wed, May 17st, 2023
 [Link](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log#sprint-2) for the sprint description.
 
-### Notes for the next retro:
-You are free to add any of your thoughts regarding the current sprint to discuss them during the next **Retro**.
-
-Nadia:
+### What went well?
 - We have a big improvement in the number of finished tasks despite on sick leave of one team member.
 - Enjoy our meetings, I hope everyone has the same feelings, if problems or discussions arise, we can handle it and find the solution.
-- I did not discuss with the team the changes in App Style Guideline (added font size, border stroke, etc.)
-- Still have a problem with estimation and modeling the process of working on issues. 
-- Our issues are too big, they should be split into small issues that are easier to understand and complete.
-
-Alex:
-- We need to assess why the first sprints were not completed.
-- We need to figure out what is preventing us from meeting release deadlines. Everyone should express their views on this problem.
-
-Yulia:
-
-
-### What went well?
 - Довольны коммуникацией, во втором спринте несмотря на болезнь закрыли больше задач
 - Начали думать и анализировать, прорабатывать ишью, учитывать мелкие подзадачи
 ### What went not so good?
+- I did not discuss with the team the changes in App Style Guideline (added font size, border stroke, etc.)
+- Still have a problem with estimation and modeling the process of working on issues. 
+- Our issues are too big, they should be split into small issues that are easier to understand and complete.
+- We need to assess why the first sprints were not completed.
+- We need to figure out what is preventing us from meeting release deadlines. Everyone should express their views on this problem.
 - Брали очень комплексные задачи не учитывали ресурсы под задачи, детально не прорабатывали, небольшие задачи оказывались комплексными, проблемы декомпозиции
 - Параллелизм в работе
 - Нужно думать про спринт а не просто сидеть и думать о своей ишью
