@@ -27,8 +27,11 @@
 
 **Main goal:** User as a pet owner can see the list of pet sitters, check the detailed information about selected pet sitter, and add personal information to the profile section.
 
-**Story points:** 17
+**Main goal status:** Failed.
 
+**Story points planned:** 17
+
+**Story points done:** 8
 
 **Planned tasks for the sprint:**
 
