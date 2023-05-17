@@ -13,6 +13,7 @@ Nadia:
 
 Alex:
 - We need to assess why the first sprints were not completed.
+- We need to figure out what is preventing us from meeting release deadlines. Everyone should express their views on this problem.
 
 Yulia:
 
