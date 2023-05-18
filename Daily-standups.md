@@ -1,5 +1,32 @@
 # Stand up - 17 May 2023
 
+## Merged in main: 1 PR
+
+#### Did yesterday:
+- **Nadia:** 
+   - merge pr #48 and close issue #16
+   - work on issue #39, #49, opened PRs #53, #54, #56
+ - **Yulia:**
+   - 
+ - **Alex:**
+   - Local work on issue #44 #15
+   - Code review.
+ 
+
+#### Will do today:
+- **Nadia:** 
+  - code review
+  - make changes for PRs #53, #54, #56
+- **Yulia:**
+  - 
+- **Alex:**
+  - Try to open pr for issue #44 and merge pr #47 and close issue #15 
+  - Code review.
+
+***
+
+# Stand up - 17 May 2023
+
 #### Did yesterday:
 - **Nadia:** 
    - opened pr #48 and made requested changes
