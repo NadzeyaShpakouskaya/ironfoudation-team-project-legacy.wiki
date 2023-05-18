@@ -1,4 +1,4 @@
-# Stand up - 17 May 2023
+# Stand up - 18 May 2023
 
 ## Merged in main: 1 PR
 
