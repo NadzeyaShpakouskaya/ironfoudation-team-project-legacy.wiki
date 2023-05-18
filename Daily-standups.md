@@ -7,7 +7,8 @@
    - merge pr #48 and close issue #16
    - work on issue #39, #49, opened PRs #53, #54, #56
  - **Yulia:**
-   - 
+   - Was working on issue #13, and opened PR.
+   - Code review.
  - **Alex:**
    - Local work on issue #44 #15
    - Code review.
@@ -18,7 +19,8 @@
   - code review
   - make changes for PRs #53, #54, #56
 - **Yulia:**
-  - 
+  - Continue work on issue #13, refactoring code.
+  - Code review (if needed).
 - **Alex:**
   - Try to open pr for issue #44 and merge pr #47 and close issue #15 
   - Code review.
