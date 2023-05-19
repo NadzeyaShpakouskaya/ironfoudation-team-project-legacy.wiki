@@ -4,7 +4,10 @@
 
 #### Did yesterday:
 - **Nadia:** 
-   - 
+   - Сode review
+   - Made changes for PRs #53, #54, #56,
+   - Merged PRs #53, 56
+   - Closed issue #49
  - **Yulia:**
    - Refactoring code of the PR for issue #13.
    - Code review.
@@ -15,7 +18,8 @@
 
 #### Will do today:
 - **Nadia:** 
-  - 
+  - Code review
+  - Make merge PR #54, close issue #39
 - **Yulia:**
   - Refactoring code of the PR for issue #13.
   - Prepare tasks for the next sprint and release.
