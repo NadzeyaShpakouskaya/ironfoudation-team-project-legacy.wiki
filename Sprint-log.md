@@ -21,7 +21,7 @@
 **Story points: 16, done 5**.
 
 **Planned tasks for the sprint:**
-[Tasks for Sprint#3](https://github.com/ios-course/ironfoudation-team-project/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+%233%4)
+[Tasks for Sprint#3](https://github.com/ios-course/ironfoudation-team-project/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+%233%22)
 ***
 
 ### Sprint #2
