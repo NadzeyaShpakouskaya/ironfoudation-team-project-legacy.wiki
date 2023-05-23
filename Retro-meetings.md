@@ -4,9 +4,13 @@
 ### Notes to discuss:
 
 Nadia:
-- Not prepared for sprint planning, spent 2 days finishing the next sprint planning.
-- Spent a lot of time on one issue ( more than 1 week for the task with 2-3 SP).
+- Not prepared for sprint planning (spent 2 days finishing the next sprint planning).
+- Spent a lot of time on a single issue ( more than 1 week for the task with 2-3 SP).
 - Performance is worse than for the previous sprint.
+- Сhange the schedule of the sprint, as we have Retro on Wednesday, next sprint finishes on Tuesday evening or Wednesday morning to help the apply changes (action items) as fast as we can, not in the middle of the next sprint. Sprint planning to move on Tuesday or Wednesday as well ??? 
+- Tracking of closed issues doesn't work, maybe we should change the form ??? or is it useless???
+- Work as a team to close issues ASAP ( initiate calls, pair programming, ask to help Dersim if you stuck)
+
 
 Alex:
 - 
@@ -31,7 +35,7 @@ Yulia:
 ### Action items
 - [ ] From the next sprint onwards, the Product Owner reviews the backlog daily to assess task availability, task priorities, and important tasks for the upcoming sprint. If there are any uncertainties or clarifications needed, additional discussions are facilitated in Slack. - @Yulia, start with the next sprint 22 may 2023
 - [ ] To mark the number of closed tasks in the Daily standups wiki - @Alex, deadline: 22 may 2023
-- [ ] [Templates for PR and issue](https://github.com/ios-course/ironfoudation-team-project/issues/39). - @Nadia, deadline: 25 may 2023
+- [x] [Templates for PR and issue](https://github.com/ios-course/ironfoudation-team-project/issues/39). - @Nadia, deadline: 25 may 2023
 
 ***
 
