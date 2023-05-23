@@ -1,3 +1,30 @@
+# Stand up - 22 May 2023
+
+## Merged in main: 3 PR
+
+#### Did yesterday:
+- **Nadia:** 
+   - 
+ - **Yulia:**
+   - Refactoring code of the PR for issue#13.
+   - Code review.
+ - **Alex:**
+   - Refactoring code of the PR for issue #44 #15
+   - Code review.
+ 
+
+#### Will do today:
+- **Nadia:** 
+  - 
+- **Yulia:**
+  - Prepare tasks for the next sprint and release.
+  - Code review.
+- **Alex:**
+  - Refactoring code of the PR for pr #47 #15 
+  - Code review.
+
+***
+
 # Stand up - 19 May 2023
 
 ## Merged in main: 1 PR
