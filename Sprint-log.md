@@ -34,7 +34,6 @@
 **Story points done:** 8
 
 **Planned tasks for the sprint:**
-
 [Tasks for Sprint#2](https://github.com/ios-course/ironfoudation-team-project/issues?q=milestone%3A%22Sprint+%232%22+)
 
 ***
