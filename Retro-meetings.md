@@ -1,6 +1,19 @@
 ## [NEXT] Retro for Sprint #3 - Wed, May 24th, 2023
 [Link](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log#sprint-3) for the sprint description.
 
+### Notes to discuss:
+
+Nadia:
+- Not prepared for sprint planning, spent 2 days finishing the next sprint planning.
+- Spent a lot of time on one issue ( more than 1 week for the task with 2-3 SP).
+- Performance is worse than for the previous sprint.
+
+Alex:
+- 
+
+Yulia:
+- 
+
 ## Retro for Sprint #2 - Wed, May 17th, 2023
 [Link](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log#sprint-2) for the sprint description.
 
