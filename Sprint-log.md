@@ -1,5 +1,8 @@
 ## Sprints
 
+
+
+
 ### Sprint #3
 
 **Start date:** 15.05.23, 10.00 GMT+3
@@ -13,7 +16,7 @@
 
 
 **Planned tasks for the sprint:**
-[link](https://github.com/ios-course/ironfoudation-team-project/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+%233%22)
+[Tasks for Sprint#3](https://github.com/ios-course/ironfoudation-team-project/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+%233%4)
 
 
 
