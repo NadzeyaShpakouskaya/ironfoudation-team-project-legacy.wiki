@@ -8,7 +8,8 @@
    - sprint planning
    - help team with opened tasks9
  - **Yulia:**
-   - 
+   - Refactoring code of the PR for issue#13.
+   - Code review. 
  - **Alex:**
    - Refactoring code of the PR for issue #44 #15
    - Code review.
@@ -21,7 +22,7 @@
   - release, if Yulia merged PR
   - help team with opened tasks
 - **Yulia:**
-  - 
+  - Try to close PR for issue#13.
 - **Alex:**
   - discussion of tasks for sprint planning
   - Code review.
