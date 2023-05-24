@@ -13,7 +13,10 @@ Nadia:
 
 
 Alex:
-- 
+- Several issues have been in the section in progress for over a week but we still haven't identified them as blockers
+- Why failed release dates twice?
+- We need to improve preparing for sprint planning
+- Need to look at other tasks and if you understand that this is a blocker, organize a group call to solve the problem
 
 Yulia:
 - 
