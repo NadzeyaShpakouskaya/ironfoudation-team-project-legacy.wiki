@@ -40,7 +40,7 @@ Yulia:
 - Perseverance in working on tasks, if free time appears, one should always occupy oneself with other tasks.
 - Previous sprints are not closed.
 ### Action items
-- [ ] From the next sprint onwards, the Product Owner reviews the backlog daily to assess task availability, task priorities, and important tasks for the upcoming sprint. If there are any uncertainties or clarifications needed, additional discussions are facilitated in Slack. - @Yulia, start with the next sprint 22 may 2023
+- [x] From the next sprint onwards, the Product Owner reviews the backlog daily to assess task availability, task priorities, and important tasks for the upcoming sprint. If there are any uncertainties or clarifications needed, additional discussions are facilitated in Slack. - @Yulia, start with the next sprint 22 may 2023
 - [x] To mark the number of closed tasks in the Daily standups wiki - @Alex, deadline: 22 may 2023
 - [x] [Templates for PR and issue](https://github.com/ios-course/ironfoudation-team-project/issues/39). - @Nadia, deadline: 25 may 2023
 
