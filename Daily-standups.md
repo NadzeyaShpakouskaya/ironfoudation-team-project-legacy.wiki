@@ -27,6 +27,9 @@
   - discussion of tasks for sprint planning
   - Code review.
 
+#### Blockers
+- issue #44 #15 #13
+
 ***
 
 # Stand up - 22 May 2023
