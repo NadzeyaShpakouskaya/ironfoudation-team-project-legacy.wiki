@@ -20,6 +20,9 @@ Alex:
 
 Yulia:
 - 
+- If a PR hangs for more than two days it is a blocker, urgently inform the team. 
+- If a blocker is found, immediately inform the team, initiate collective calls.
+- Initiate group short calls before re-review in case of any doubt.
 
 ## Retro for Sprint #2 - Wed, May 17th, 2023
 [Link](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log#sprint-2) for the sprint description.
