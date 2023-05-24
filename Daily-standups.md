@@ -1,3 +1,29 @@
+# Stand up - 24 May 2023
+
+## Merged in main: 0 PR
+
+#### Did yesterday:
+- **Nadia:**
+   - collective work on blockers
+- **Julia:**
+   - fix teamms pr
+    - added an issue for new tasks as there were comments in pr
+- **Alex:**
+   - fixed together with Nadia a couple of pr
+
+#### Will do today:
+- **Nadia:**
+   - collective work on blockers
+- **Julia:**
+   - Preparing for the first release, changelog draft
+- **Alex:**
+   - close blockers
+
+#### Blockers
+- issue #44 #15 #13
+
+***
+
 # Stand up - 23 May 2023
 
 ## Merged in main: 0 PR
