@@ -19,6 +19,7 @@ Alex:
 - Need to look at other tasks and if you understand that this is a blocker, organize a group call to solve the problem
 
 Yulia:
+- !!! Work on common backlog during the whole sprint.
 - A long period of time between making changes and sending the PR to re-review.
 - If a PR hangs for more than two days it is a blocker, urgently inform the team. 
 - If a blocker is found, immediately inform the team, initiate collective calls.
