@@ -1,29 +1,35 @@
-## [NEXT] Retro for Sprint #3 - Wed, May 24th, 2023
+## [NEXT] Retro for Sprint #4 - Wed, June 2th, 2023
+[Link](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log#sprint-4) for the sprint description.
+
+### What went well?
+
+### What went not so good?
+
+### Action items
+
+## Retro for Sprint #3 - Wed, May 24th, 2023
 [Link](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log#sprint-3) for the sprint description.
 
-### Notes to discuss:
+### What went well?
 
-Nadia:
+### What went not so good?
+- Still have a problem with estimation and modeling the process of working on issues. 
+- Our issues are too big, they should be split into small issues that are easier to understand and complete.
+- We need to figure out what is preventing us from meeting release deadlines. Everyone should express their views on this problem.
+- Previous sprints are not closed.
 - Not prepared for sprint planning (spent 2 days finishing the next sprint planning).
 - Spent a lot of time on a single issue ( more than 1 week for the task with 2-3 SP).
 - Performance is worse than for the previous sprint.
-- Сhange the schedule of the sprint, as we have Retro on Wednesday, next sprint finishes on Tuesday evening or Wednesday morning to help the apply changes (action items) as fast as we can, not in the middle of the next sprint. Sprint planning to move on Tuesday or Wednesday as well ??? 
-- Tracking of closed issues doesn't work, maybe we should change the form ??? or is it useless???
-- Work as a team to close issues ASAP ( initiate calls, pair programming, ask to help Dersim if you stuck)
-
-
-Alex:
-- Several issues have been in the section in progress for over a week but we still haven't identified them as blockers
-- Why failed release dates twice?
-- We need to improve preparing for sprint planning
-- Need to look at other tasks and if you understand that this is a blocker, organize a group call to solve the problem
-
-Yulia:
-- !!! Work on common backlog during the whole sprint.
 - A long period of time between making changes and sending the PR to re-review.
-- If a PR hangs for more than two days it is a blocker, urgently inform the team. 
-- If a blocker is found, immediately inform the team, initiate collective calls.
-- Initiate group short calls before re-review in case of any doubt.
+
+### Action items
+- [ ] Initiate everyday calls(after daily meeting, 30-45min) for disscus(Our issues are too big, they should be split into small issues that are easier to understand and complete) common backlog - @Yulia, deadline: 24 may 2023
+- [ ] If PR have 1 iteration and problems are not solved facilitated team call - @Alex, deadline: 24 may 2023
+- [ ] If you don't understand code that you copied from Stackoverflow - facilitated team call - @Teammembers, deadline: 24 may 2023
+- [ ] Integration notification from Github to Slack - @Dersim, deadline: 25 may 2023
+- [ ] Retero meeting reschedule friday 13.00-14.00 GMT +3 - @Nadia, deadline: 24 may 2023
+- [ ] From the next sprint onwards, the Product Owner reviews the backlog daily to assess task availability, task priorities, and important tasks for the upcoming sprint. If there are any uncertainties or clarifications needed, additional discussions are facilitated in Slack. - @Yulia, start with the next sprint 26 may 2023
+- [ ] To mark the number of closed tasks in the Daily standups wiki - @Alex, deadline: 26 may 2023
 
 ## Retro for Sprint #2 - Wed, May 17th, 2023
 [Link](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log#sprint-2) for the sprint description.
