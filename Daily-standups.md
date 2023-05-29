@@ -1,3 +1,30 @@
+# Stand up - 25 May 2023
+
+## Merged in main: 0 PR
+
+#### Did yesterday:
+- **Nadia:**
+  - retro
+  - code review
+  - helped the team with open tasks
+
+- **Julia:**
+
+- **Alex:**
+
+#### Will do today:
+- **Nadia:**
+   - collective work on blockers
+- **Julia:**
+
+- **Alex:**
+
+
+#### Blockers
+- issue #44 #15 #13
+***
+
+
 # Stand up - 24 May 2023
 
 ## Merged in main: 0 PR
