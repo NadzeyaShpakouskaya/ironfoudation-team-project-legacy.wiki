@@ -1,7 +1,8 @@
 ## Sprints
+
 ### Sprint #4
 
-**date:** 22.05.23, 10.00 GMT+3 - 29.05.23, 10.00 GMT+3
+**date:** 22.05.23, 10.00 GMT+3 - 29.05.23, 12.00 GMT+3
 
 **Main goal:** The user as a pet owner can see the list of pet sitters, check the detailed information about selected pet sitter, and add personal information to the profile section.
 
@@ -10,6 +11,8 @@
 
 **Planned tasks for the sprint:**
 [Tasks for Sprint#4](https://github.com/ios-course/ironfoudation-team-project/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+%234%22)
+
+***
 
 ### Sprint #3
 
@@ -32,7 +35,7 @@
 
 **Main goal status:** Failed.
 
-**Story points planned: 17, done:8 **
+**Story points planned:** 17, **done:** 8 
 
 **Planned tasks for the sprint:**
 [Tasks for Sprint#2](https://github.com/ios-course/ironfoudation-team-project/issues?q=milestone%3A%22Sprint+%232%22+)
