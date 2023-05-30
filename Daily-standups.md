@@ -1,3 +1,27 @@
+# Stand up - 30 May 2023
+## Merged in main: 0 PR
+#### Did yesterday:
+- **Nadia:**
+  - sprint planning
+  - was working on issue #74
+- **Julia:**
+
+- **Alex:**
+
+#### Will do today:
+- **Nadia:**
+  - code review, if required
+  - work on issue #72
+  - open PRs for issue #72 and 74
+  - make changes, if required.
+- **Julia:**
+
+- **Alex:**
+  - code review
+  - help with PR
+Blockers
+issue #44 #15 #13
+
 # Stand up - 29 May 2023
 ## Merged in main: 0 PR
 #### Did yesterday:
