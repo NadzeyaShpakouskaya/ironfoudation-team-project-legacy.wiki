@@ -1,5 +1,5 @@
 # Stand up - 30 May 2023
-## Merged in main: 0 PR
+## Merged in main: 1 PR
 #### Did yesterday:
 - **Nadia:**
   - sprint planning
