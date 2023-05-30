@@ -14,6 +14,6 @@ To access the meeting, please contact TL.
 
 #### [Retro meetings](https://github.com/ios-course/ironfoudation-team-project/wiki/Retro-meetings)
 
-The retrospective is **every Wednesday at 11.00 A.M. (GTM+3)**. 
+The retrospective is **every Friday at 13.00 A.M. (GTM+3)**. 
 
 To access the meeting, please contact TL.
