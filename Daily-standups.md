@@ -20,7 +20,7 @@
   - code review
   - help with PR
 Blockers
-issue #44 #15 #13
+issue #76
 
 # Stand up - 29 May 2023
 ## Merged in main: 0 PR
