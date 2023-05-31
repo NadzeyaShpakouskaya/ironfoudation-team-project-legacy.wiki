@@ -17,8 +17,8 @@
 - **Alex:**
   - Reviewing PRs
   - Starting issue #70
-Blockers
-#67 #76
+
+- Blockers: issues #67 #76
 
 # Stand up - 30 May 2023
 ## Merged in main: 1 PR
