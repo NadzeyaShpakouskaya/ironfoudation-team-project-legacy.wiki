@@ -1,5 +1,5 @@
 # Stand up - 31 May 2023
-## Merged in main: 1 PR
+## Merged in main: 0 PR
 #### Did yesterday:
 - **Nadia:**
   - Fixes in PR that was later merged
