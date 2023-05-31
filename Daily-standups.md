@@ -1,3 +1,25 @@
+# Stand up - 31 May 2023
+## Merged in main: 1 PR
+#### Did yesterday:
+- **Nadia:**
+  - Fixes in PR that was later merged
+  - Replies to comments on task 76
+- **Julia:**
+  - Working on the current tasks
+- **Alex:**
+  - Reviewed PRs
+#### Will do today:
+- **Nadia:**
+  - Attempt to merge issue #76
+- **Julia:**
+  - Working on current PRs
+  - Bug fixes in current PRs
+- **Alex:**
+  - Reviewing PRs
+  - Starting issue #70
+Blockers
+67 76
+
 # Stand up - 30 May 2023
 ## Merged in main: 1 PR
 #### Did yesterday:
