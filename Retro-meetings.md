@@ -1,6 +1,16 @@
 ## [NEXT] Retro for Sprint #4 - Wed, June 2th, 2023
 [Link](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log#sprint-4) for the sprint description.
 
+TO DISCUSS:
+
+#### Nadia:
+- made the first release;
+- work more collaborative;
+- worked more effectively on issue AC.
+- had 2 PRs that were closed without merging, didn't discuss API properly, and wasted time.
+ 
+
+
 ### What went well?
 
 ### What went not so good?
