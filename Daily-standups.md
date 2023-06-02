@@ -1,3 +1,5 @@
+Notify the team the number of closed tasks in the Daily standups - @Alex
+
 # Stand up - 1 June 2023
 ## Merged in main: 1 PR
 #### Did yesterday:
