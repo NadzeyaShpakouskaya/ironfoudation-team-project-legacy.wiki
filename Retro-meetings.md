@@ -10,6 +10,8 @@ TO DISCUSS:
 - had 2 PRs that were closed without merging, didn't discuss API properly, and wasted time.
 
 #### Julya:
+- Still have a problem with estimation from my side. I should ask the team every time when the problem with understanding work steps on the task are appear.
+- How a PO I should collect feedback from the users and create tasks to the received recommendation.
 
 What went well? 
 
@@ -18,11 +20,6 @@ What went well?
 - Well-coordinated teamwork with PR-blockers.
 
 What went not so good?
-
-- Still have a problem with estimation from my side. I should ask the team every time when the problem with understanding work steps on the task are appear.
-- How a PO I should collect feedback from the users and create tasks to the received recommendation.
-
-
 
 
 ### What went well?
