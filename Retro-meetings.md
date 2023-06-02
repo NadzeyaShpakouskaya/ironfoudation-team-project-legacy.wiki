@@ -8,7 +8,21 @@ TO DISCUSS:
 - work more collaborative;
 - worked more effectively on issue AC.
 - had 2 PRs that were closed without merging, didn't discuss API properly, and wasted time.
- 
+
+#### Julya:
+
+What went well? 
+
+- Everyday calls after daily meeting for discuss issues for the next sprint helps to complete common backlog and helps with understanding the work on the issue. 
+- First release.
+- Well-coordinated teamwork with PR-blockers.
+
+What went not so good?
+
+- Still have a problem with estimation from my side. I should ask the team every time when the problem with understanding work steps on the task are appear.
+- How a PO I should collect feedback from the users and create tasks to the received recommendation.
+
+
 
 
 ### What went well?
