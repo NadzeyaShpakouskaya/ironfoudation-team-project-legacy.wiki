@@ -1,4 +1,29 @@
-Notify the team the number of closed tasks in the Daily standups - @Alex
+# Stand up - 2 June 2023
+## Merged in main: 1 PR
+## Alex should remind the team about tasks that hang for more than one day and initiate calls to solve these blockers
+#### Did yesterday:
+- **Nadia:**
+  - Working on PR #76
+  - Working on issue #72 PR #77
+  - Reviewed PRs
+- **Julia:**
+  - Working on the current tasks #71 PR #81
+  - Working on release PR
+  - Reviewed PRs
+- **Alex:**
+  - Reviewed PRs
+#### Will do today:
+- **Nadia:**
+  - Try to complete PR #76
+  - Reviewing PRs
+- **Julia:**
+  - Try to complete PR #81
+  - Reviewing PRs
+- **Alex:**
+  - Reviewing PRs
+  - Working on issue #70
+
+- Blockers: PR #81, issues #76
 
 # Stand up - 1 June 2023
 ## Merged in main: 1 PR
