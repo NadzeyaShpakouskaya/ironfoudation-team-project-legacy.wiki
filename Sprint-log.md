@@ -3,8 +3,10 @@
 
 **date:** 05.06.23, 12.00 GMT+3 - 12.06.23, 12.00 GMT+3
 
-**Main goal:** The user as a pet owner can see the list of pet sitters, check the detailed information about selected pet sitter, add and edit personal information to the profile section.
-
+**Main goal:** The user should be able to select how to run the app - as a pet owner or a pet sitter. Create View to display two buttons for (log in as pet owner and pet sitter);
+- The I am an owner button redirects to the main tab screen for a pet owner;
+- The I am a sitter button redirects to the main tab screen for a pet sitter;
+- Pressing on the button triggers ViewModel to save the selected role as user Preferences.
 
 **Story points: XX**
 
