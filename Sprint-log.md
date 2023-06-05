@@ -6,7 +6,7 @@
 **Main goal:** The user should be able to select how to run the app - as a pet owner or a pet sitter:
 - The I am an owner button on the `Log in screen` redirects to the main tab screen for a pet owner; the I am a sitter button redirects to the main tab screen for a pet sitter; pressing on the button triggers ViewModel to save the selected role as user Preferences.
 
-**Story points: 10
+**Story points: 12
 
 **Planned tasks for the sprint:**
 [Tasks for Sprint#6](https://github.com/ios-course/ironfoudation-team-project/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+%236%22)
