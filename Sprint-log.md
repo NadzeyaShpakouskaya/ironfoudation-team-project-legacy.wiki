@@ -3,10 +3,16 @@
 
 **date:** 05.06.23, 12.00 GMT+3 - 12.06.23, 12.00 GMT+3
 
-**Main goal:** The user should be able to select how to run the app - as a pet owner or a pet sitter. Create View to display two buttons for (log in as pet owner and pet sitter);
-- The I am an owner button redirects to the main tab screen for a pet owner;
-- The I am a sitter button redirects to the main tab screen for a pet sitter;
-- Pressing on the button triggers ViewModel to save the selected role as user Preferences.
+**Main goal:** The user should be able to select how to run the app - as a pet owner or a pet sitter:
+- The I am an owner button on the `Log in screen` redirects to the main tab screen for a pet owner; the I am a sitter button redirects to the main tab screen for a pet sitter; pressing on the button triggers ViewModel to save the selected role as user Preferences.
+
+Added by users requests: 
+- ability to copy text information from text fields;
+- pet sitter's filter (by prise, address) in the pet sitters list;
+
+Fixed by users requests: 
+- First and last name display;
+- Display full information about pet sitter.
 
 **Story points: XX**
 
