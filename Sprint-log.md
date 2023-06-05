@@ -1,7 +1,7 @@
 ## Sprints
 ### Sprint #6
 
-**date:** 05.06.23, 12.00 GMT+3 - 12.06.23, 12.00 GMT+3
+**date:** 06.06.23, 08.00 GMT+3 - 13.06.23, 08.00 GMT+3
 
 **Main goal:** The user should be able to select how to run the app - as a pet owner or a pet sitter:
 - The I am an owner button on the `Log in screen` redirects to the main tab screen for a pet owner; the I am a sitter button redirects to the main tab screen for a pet sitter; pressing on the button triggers ViewModel to save the selected role as user Preferences.
