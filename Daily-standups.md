@@ -20,7 +20,6 @@
 
 # Stand up - 2 June 2023
 ## Merged in main: 1 PR
-## Alex should remind the team about tasks that hang for more than one day and initiate calls to solve these blockers
 #### Did yesterday:
 - **Nadia:**
   - Working on PR #76
