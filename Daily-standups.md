@@ -1,3 +1,23 @@
+# Stand up - 5 June 2023
+## Merged in main: 3 PR
+#### Did yesterday:
+- **Nadia:**
+  - work and merge two PR with viewmodel and string extension #88 #95
+- **Julia:**
+  - work and merge #81
+- **Alex:**
+  - work on PR with app icon and view
+#### Will do today:
+- **Nadia:**
+  - sprint planning and new issues
+- **Julia:**
+  - sprint planning and new issues
+- **Alex:**
+  - sprint planning and new issues
+  - try to merge my PR #93 to prepare for the second release
+
+- Blockers: PR #93 @Alex
+
 # Stand up - 2 June 2023
 ## Merged in main: 1 PR
 ## Alex should remind the team about tasks that hang for more than one day and initiate calls to solve these blockers
