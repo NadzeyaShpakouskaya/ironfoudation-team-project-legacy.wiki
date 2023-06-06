@@ -2,7 +2,7 @@
 [Link](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log#sprint-6) for the sprint description.
 
 ### What went well?
-- 
+- easy to work on tasks, when they are described in detail and split into small subtasks.
 ### What went not so good?
 - пятница вылетает вторая половина дня, пиары висят до понедельника вторника
 - все еще осталась проблема с спринтпланингом, две задачи оказались не проработаны + были добавлены лишние задачи к спринту
