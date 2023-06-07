@@ -1,3 +1,42 @@
+# Stand up - 7 June 2023
+## Merged in main: 2 PR
+#### Did yesterday:
+- **Nadia:**
+   - successfully merged PR 108 109
+- **Julia:**
+   - started working on the ViewModel issue 102
+- **Alex:**
+   - started work on issue 110
+#### Will do today:
+- **Nadia:**
+   - edits in PR 111, I will push my others PR after PR with issue 110 appears
+- **Julia:**
+   - working on 102 issues, waiting for push my PR, blocked by 110 issue
+- **Alex:**
+   - as quickly as possible 110 issues are being prepared for PR review, after that I will work on a view model for signin
+
+- Blockers: PR #111 ISSUE #80 #84 #85 #102 #110
+
+# Stand up - 6 June 2023
+## Merged in main: 2 PR
+#### Did yesterday:
+- **Nadia:**
+  - merged 105 106 PR, prepare to release
+- **Julia:**
+  - prepare to release
+- **Alex:**
+  - prepare to release
+#### Will do today:
+- **Nadia:**
+  - sprint planning and new issues
+- **Julia:**
+  - sprint planning and new issues
+- **Alex:**
+  - sprint planning and new issues
+  - try to merge my PR #93 to prepare for the second release
+
+- Blockers: PR #93
+
 # Stand up - 5 June 2023
 ## Merged in main: 3 PR
 #### Did yesterday:
