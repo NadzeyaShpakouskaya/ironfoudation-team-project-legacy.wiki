@@ -1,3 +1,34 @@
+# Stand up - 8 June 2023
+## Merged in main: 0 PR
+#### Did yesterday:
+- **Nadia:**
+    - worked on 84 tasks did PR on the preference model
+- **Julia K.:**
+    - work on 102 issues
+- **Julia N.:**
+    - looked through the code, the scheme on miro, wiki, retro
+- **Marina:**
+    - ToDo add task
+- **Alex:**
+    - work with 115 PR
+- **Ivan:**
+    - ToDo add task
+#### Will do today:
+- **Nadia:**
+    - I will work on PR for 85 84 issues, resolve onboarding issues
+- **Julia K.:**
+    - creation of PR for 102 issues, working out the backlog of tasks with new guys in the format + nadia or sasha
+- **Julia N.:**
+    - ToDo add task, help with current tasks on the project
+- **Marina:**
+    - ToDo add task
+- **Alex:**
+    - merge 115 PR and work on 80 issues
+- **Ivan:**
+    - ToDo add task
+
+- Blockers: PR #115
+
 # Stand up - 7 June 2023
 ## Merged in main: 2 PR
 #### Did yesterday:
