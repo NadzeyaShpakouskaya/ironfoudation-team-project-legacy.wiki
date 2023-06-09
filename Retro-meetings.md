@@ -8,12 +8,11 @@
 ### What went not so good?
 - Unprepared tasks in the sprint backlog (bad preparation of PO).
 - Uncoordinated teamwork with PR-blockers.
+- New approaches to organizing the work of a large team are needed.
 - Friday afternoon lost, PR hangs until Monday Tuesday.
 - There was still a problem with sprint planning, two tasks were not worked out + extra tasks were added to the sprint.
 
 ### Action items
-
-
 
 
 
