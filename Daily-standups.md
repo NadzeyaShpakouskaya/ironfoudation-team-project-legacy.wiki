@@ -2,7 +2,7 @@
 ## Merged in main: 0 PR
 #### Did yesterday:
 - **Nadia:**
-    - I reviewed all the PRs I was assigned to as a reviewer, updated my PR blocker, and requested a review from the team.
+    -
 - **Julia K.:**
     - 
 - **Julia N.:**
@@ -10,7 +10,7 @@
 - **Marina:**
     - 
 - **Alex:**
-    - 
+    - I reviewed all the PRs I was assigned to as a reviewer, updated my PR blocker, and requested a review from the team.
 - **Ivan:**
     - 
 #### Will do today:
