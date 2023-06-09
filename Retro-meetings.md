@@ -16,9 +16,9 @@
 - There was still a problem with sprint planning, two tasks were not worked out + extra tasks were added to the sprint.
 
 ### Action items
-- [ ] Clearly track the number of closed tasks considering the days allocated for sprint - @Yulya, deadline: 9 June 2023 .
-- [ ] From the next sprint onwards, the Product Owner reviews the backlog daily to assess task availability, task priorities, and important tasks for the upcoming sprint. If there are any uncertainties or clarifications needed, additional discussions are facilitated in Slack. - @Yulia, start with the next sprint 12 june 2023
-- [ ] To mark the number of closed tasks in the Daily standups wiki - @Alex, deadline: 12 June 2023
+- [ ] Clearly track the number of closed tasks considering the days allocated for sprint - @Vania, deadline: 9 June 2023.
+- [ ] Before everyday common backlog discussion PO reviews the backlog daily, does task priorities. - @Yulia, start with the next sprint 12 June 2023. 
+- [ ] To mark the number of closed tasks in the Daily standups wiki - @Alex, deadline: 12 June 2023.
 
 ## Retro for Sprint #4-5 - Wed, June 2th, 2023
 [Link](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log#sprint-4) for the sprint description.
