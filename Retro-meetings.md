@@ -17,7 +17,8 @@
 
 ### Action items
 - [ ] Clearly track the number of closed tasks considering the days allocated for sprint - Vania, deadline: 9 June 2023.
-- [ ] After daily if the PR-blockers was found, quickly and on the same day close it - Vania, deadline: 9 June 2023.
+- [ ] If the PR-blockers was found, quickly and on the same day close it - team: 9 June 2023.
+- [ ] Before daily meeting each one fills in the Daily section on the wiki page - team: 9 June 2023.
 - [ ] Before everyday common backlog discussion PO reviews the backlog, does task priorities, split tasks into small subtask  - Nadia, Yuliya N. start with the next sprint 14 June 2023.
 
 
