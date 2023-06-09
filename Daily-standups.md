@@ -58,7 +58,7 @@
 - **Ivan:**
     - 
 
-- Blockers: PR #115
+- 
 
 # Stand up - 8 June 2023
 ## Merged in main: 0 PR
