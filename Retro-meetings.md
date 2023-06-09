@@ -2,12 +2,20 @@
 [Link](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log#sprint-6) for the sprint description.
 
 ### What went well?
-- easy to work on tasks, when they are described in detail and split into small subtasks.
+- Easy to work on tasks, when they are described in detail and split into small subtasks.
+- Second release.
+- The team has grown.
 ### What went not so good?
-- пятница вылетает вторая половина дня, пиары висят до понедельника вторника
-- все еще осталась проблема с спринтпланингом, две задачи оказались не проработаны + были добавлены лишние задачи к спринту
+- Unprepared tasks in the sprint backlog (bad preparation of PO).
+- Uncoordinated teamwork with PR-blockers.
+- Friday afternoon lost, PR hangs until Monday Tuesday.
+- There was still a problem with sprint planning, two tasks were not worked out + extra tasks were added to the sprint.
 
 ### Action items
+
+
+
+
 
 ## Retro for Sprint #4-5 - Wed, June 2th, 2023
 [Link](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log#sprint-4) for the sprint description.
@@ -16,8 +24,8 @@
 - Everyday calls after daily meeting for discuss issues for the next sprint helps to complete common backlog and helps with understanding the work on the issue. 
 - First release.
 - Well-coordinated teamwork with PR-blockers.
-- We are super active team
-- Work more collaborative;
+- We are super active team.
+- Work more collaborative.
 - Worked more effectively on issue Acceptance Criteria.
 ### What went not so good?
 - Alex person with low perfomance
