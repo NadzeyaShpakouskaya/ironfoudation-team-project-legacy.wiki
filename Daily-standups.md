@@ -43,7 +43,8 @@
 - **Alex:**
     - Helped with onboarding new team members, created PR #115
 - **Ivan:**
-    - 
+    - Familiarised with the project and repo. Started working on the issue [#98](https://github.com/ios-course/ironfoudation-team-project/issues/98).
+
 #### Will do today:
 - **Nadia:**
     - 
@@ -56,7 +57,7 @@
 - **Alex:**
     - updating my PR blocker #115
 - **Ivan:**
-    - 
+    - Work on the issue [#98](https://github.com/ios-course/ironfoudation-team-project/issues/98). Plan to open PR in 1.5 - 2 hours.
 
 - 
 
