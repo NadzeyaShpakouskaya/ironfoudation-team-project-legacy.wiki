@@ -5,6 +5,7 @@
 - Easy to work on tasks, when they are described in detail and split into small subtasks.
 - Second release.
 - The team has grown.
+- New team members quickly joined the work.
 - A more convenient time for the end of the sprint has been chosen.
 ### What went not so good?
 - Unprepared tasks in the sprint backlog (bad preparation of PO).
