@@ -7,6 +7,7 @@
 - The team has grown.
 - New team members quickly joined the work.
 - A more convenient time for the end of the sprint has been chosen.
+
 ### What went not so good?
 - Unprepared tasks in the sprint backlog (bad preparation of PO).
 - Uncoordinated teamwork with PR-blockers.
@@ -15,7 +16,7 @@
 - There was still a problem with sprint planning, two tasks were not worked out + extra tasks were added to the sprint.
 
 ### Action items
-- [ ] If PR have 1 iteration and problems are not solved facilitated team call - @Team, deadline: 13 june 2023
+- [ ] Clearly track the number of closed tasks considering the days allocated for sprint.
 - [ ] From the next sprint onwards, the Product Owner reviews the backlog daily to assess task availability, task priorities, and important tasks for the upcoming sprint. If there are any uncertainties or clarifications needed, additional discussions are facilitated in Slack. - @Yulia, start with the next sprint 12 june 2023
 - [ ] To mark the number of closed tasks in the Daily standups wiki - @Alex, deadline: 12 June 2023
 
@@ -36,7 +37,7 @@
 
 ### Action items
 - [x] For tasks with writing an public API, describe the proposed API at the high level, then discuss in team or in general channel in slack - @Team, deadline: 6 june 2023
-- [ ] If PR have 1 iteration and problems are not solved facilitated team call - @Team, deadline: 6 june 2023
+- [x] If PR have 1 iteration and problems are not solved facilitated team call - @Team, deadline: 6 june 2023
 - [ ] From the next sprint onwards, the Product Owner reviews the backlog daily to assess task availability, task priorities, and important tasks for the upcoming sprint. If there are any uncertainties or clarifications needed, additional discussions are facilitated in Slack. - @Yulia, start with the next sprint 5 june 2023
 - [x] PO should collect feedback from the users(now in slack after release) and create tasks to the received recommendation. - @Yulia deadline: 5 june 2023
 - [ ] To mark the number of closed tasks in the Daily standups wiki - @Alex, deadline: 5 june 2023
