@@ -17,7 +17,7 @@
 
 ### Action items
 - [ ] Clearly track the number of closed tasks considering the days allocated for sprint - @Vania, deadline: 9 June 2023.
-- [ ] Before everyday common backlog discussion PO reviews the backlog, does task priorities, split tasks into small subtask  - @Nadia,@Vania start with the next sprint 12 June 2023. 
+- [ ] Before everyday common backlog discussion PO reviews the backlog, does task priorities, split tasks into small subtask  - @Nadia, @Yulya start with the next sprint 14 June 2023. 
 - [ ] To mark the number of closed tasks in the Daily standups wiki - @Alex, deadline: 12 June 2023.
 
 ## Retro for Sprint #4-5 - Wed, June 2th, 2023
