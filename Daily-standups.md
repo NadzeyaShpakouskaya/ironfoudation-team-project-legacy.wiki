@@ -1,3 +1,65 @@
+# Stand up - 12 June 2023
+## Merged in main: 0 PR
+#### Did yesterday:
+- **Nadia:**
+    - I reviewed all the PRs I was assigned to as a reviewer, updated my PR blocker, and requested a review from the team.
+- **Julia K.:**
+    - 
+- **Julia N.:**
+    - 
+- **Marina:**
+    - 
+- **Alex:**
+    - 
+- **Ivan:**
+    - 
+#### Will do today:
+- **Nadia:**
+    - 
+- **Julia K.:**
+    - 
+- **Julia N.:**
+    - 
+- **Marina:**
+    - 
+- **Alex:**
+    - 
+- **Ivan:**
+    - 
+
+- Blockers: PR #115
+
+# Stand up - 9 June 2023
+## Merged in main: 0 PR
+#### Did yesterday:
+- **Nadia:**
+    - 
+- **Julia K.:**
+    - 
+- **Julia N.:**
+    - 
+- **Marina:**
+    - 
+- **Alex:**
+    - Helped with onboarding new team members, created PR #115
+- **Ivan:**
+    - 
+#### Will do today:
+- **Nadia:**
+    - 
+- **Julia K.:**
+    - 
+- **Julia N.:**
+    - 
+- **Marina:**
+    - 
+- **Alex:**
+    - updating my PR blocker #115
+- **Ivan:**
+    - 
+
+- Blockers: PR #115
+
 # Stand up - 8 June 2023
 ## Merged in main: 0 PR
 #### Did yesterday:
