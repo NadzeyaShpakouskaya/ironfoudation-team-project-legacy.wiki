@@ -1,4 +1,4 @@
-## NEXT Retro for Sprint #6 - Wed, June 9th, 2023
+Retro for Sprint #6 - Wed, June 9th, 2023
 [Link](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log#sprint-6) for the sprint description.
 
 ### What went well?
