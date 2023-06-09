@@ -16,7 +16,7 @@
 - There was still a problem with sprint planning, two tasks were not worked out + extra tasks were added to the sprint.
 
 ### Action items
-- [ ] Clearly track the number of closed tasks considering the days allocated for sprint.
+- [ ] Clearly track the number of closed tasks considering the days allocated for sprint - @Yulya, deadline: 9 June 2023 .
 - [ ] From the next sprint onwards, the Product Owner reviews the backlog daily to assess task availability, task priorities, and important tasks for the upcoming sprint. If there are any uncertainties or clarifications needed, additional discussions are facilitated in Slack. - @Yulia, start with the next sprint 12 june 2023
 - [ ] To mark the number of closed tasks in the Daily standups wiki - @Alex, deadline: 12 June 2023
 
