@@ -16,9 +16,10 @@
 - There was still a problem with sprint planning, two tasks were not worked out + extra tasks were added to the sprint.
 
 ### Action items
-- [ ] Clearly track the number of closed tasks considering the days allocated for sprint - @Vania, deadline: 9 June 2023.
-- [ ] Before everyday common backlog discussion PO reviews the backlog, does task priorities, split tasks into small subtask  - @Nadia, @Yulya start with the next sprint 14 June 2023. 
-- [ ] To mark the number of closed tasks in the Daily standups wiki - @Alex, deadline: 12 June 2023.
+- [ ] Clearly track the number of closed tasks considering the days allocated for sprint - Vania, deadline: 9 June 2023.
+- [ ] After daily if the PR-blockers was found, quickly and on the same day close it - Vania, deadline: 9 June 2023.
+- [ ] Before everyday common backlog discussion PO reviews the backlog, does task priorities, split tasks into small subtask  - Nadia, Yuliya N. start with the next sprint 14 June 2023.
+
 
 ## Retro for Sprint #4-5 - Wed, June 2th, 2023
 [Link](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log#sprint-4) for the sprint description.
