@@ -9,11 +9,10 @@
 - A more convenient time for the end of the sprint has been chosen.
 
 ### What went not so good?
-- Unprepared tasks in the sprint backlog (bad preparation of PO).
+- Unprepared tasks in the sprint backlog (bad preparation of PO). There was still a problem with sprint planning, two tasks were not worked out + extra tasks were added to the sprint.
 - Uncoordinated teamwork with PR-blockers.
 - New approaches to organizing the work of a large team are needed.
 - Friday afternoon lost, PR hangs until Monday Tuesday.
-- There was still a problem with sprint planning, two tasks were not worked out + extra tasks were added to the sprint.
 
 ### Action items
 - [ ] Clearly track the number of closed tasks considering the days allocated for sprint - Vania, deadline: 9 June 2023.
