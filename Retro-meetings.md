@@ -18,7 +18,7 @@ Retro for Sprint #6 - Wed, June 9th, 2023
 - [ ] Clearly track the number of closed tasks considering the days allocated for sprint - Vania, deadline: 9 June 2023.
 - [ ] If the PR-blockers was found, quickly and on the same day close it - team: 9 June 2023.
 - [ ] Before daily meeting each one fills in the Daily section on the wiki page - team: 9 June 2023.
-- [ ] Before everyday common backlog discussion PO reviews the backlog, does task priorities, split tasks into small subtask  - Nadia, Yuliya N. start with the next sprint 14 June 2023.
+- [ ] Before everyday common backlog discussion responsible people reviews the backlog, does task priorities, split tasks into small subtask  - Nadia, Yuliya N. start with the next sprint 14 June 2023.
 
 
 ## Retro for Sprint #4-5 - Wed, June 2th, 2023
