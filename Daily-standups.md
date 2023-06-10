@@ -2,7 +2,7 @@
 ## Merged in main: 0 PR
 #### Did yesterday:
 - **Nadia:**
-    -
+    - was working on the common backlog, made code reviews.
 - **Julia K.:**
     - 
 - **Julia N.:**
@@ -33,7 +33,7 @@
 ## Merged in main: 1 PR
 #### Did yesterday:
 - **Nadia:**
-    - 
+    - intro meeting and onboarding process for the new team members, helped the team with tasks
 - **Julia K.:**
     - 
 - **Julia N.:**
@@ -47,7 +47,7 @@
 
 #### Will do today:
 - **Nadia:**
-    - 
+    - work on the common backlog and code review.
 - **Julia K.:**
     - 
 - **Julia N.:**
