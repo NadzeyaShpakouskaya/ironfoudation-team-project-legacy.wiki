@@ -11,10 +11,12 @@
 * For pet owners, add the ability to see the list of sitters, that posted their information.
 
 
-**Story points: **
+**Story points: not estimated yet**
 
 **Planned tasks for the sprint:**
 [Tasks for Sprint#7](https://github.com/ios-course/ironfoudation-team-project/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+%237%22)
+
+***
 
 
 ### Sprint #6
