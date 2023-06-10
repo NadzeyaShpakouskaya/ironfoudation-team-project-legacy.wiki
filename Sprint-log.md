@@ -1,7 +1,25 @@
 ## Sprints
+### Sprint #7
+
+**Date:** 13.06.23, 08.00 GMT+3 - 20.06.23, 08.00 GMT+3
+
+**Main goal:** Add the ability for pet owners to get real (actual) information about pet sitters, which was added by petsitters on their own.
+
+* Backend (simple version).
+* Implement a network layer to send data to or get data from the backend.
+* For pet sitters, add the ability to post their info in our app. 
+* For pet owners, add the ability to see the list of sitters, that posted their information.
+
+
+**Story points: **
+
+**Planned tasks for the sprint:**
+[Tasks for Sprint#7](https://github.com/ios-course/ironfoudation-team-project/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+%237%22)
+
+
 ### Sprint #6
 
-**date:** 06.06.23, 08.00 GMT+3 - 13.06.23, 08.00 GMT+3
+**Date:** 06.06.23, 08.00 GMT+3 - 13.06.23, 08.00 GMT+3
 
 **Main goal:** The user should be able to select how to run the app - as a pet owner or a pet sitter:
  - The I am an owner button on the `Log in screen` redirects to the main tab screen for a pet owner; 
