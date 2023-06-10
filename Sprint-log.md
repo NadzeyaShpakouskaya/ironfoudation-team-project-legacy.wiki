@@ -5,6 +5,7 @@
 
 **Main goal:** Add the ability for pet owners to get real (actual) information about pet sitters, which was added by petsitters on their own.
 
+Have to do (implement):
 * Backend (simple version).
 * Implement a network layer to send data to or get data from the backend.
 * For pet sitters, add the ability to post their info in our app. 
