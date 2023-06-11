@@ -4,7 +4,7 @@
 - **Nadia:**
     - was working on the common backlog, made code reviews.
 - **Julia K.:**
-    - 
+    - prepare PR for 102 issue, work on new issue [] (after sprint planing).
 - **Julia N.:**
     - 
 - **Marina:**
@@ -17,7 +17,7 @@
 - **Nadia:**
     - 
 - **Julia K.:**
-    - 
+    - made code reviews.
 - **Julia N.:**
     - 
 - **Marina:**
@@ -35,7 +35,7 @@
 - **Nadia:**
     - intro meeting and onboarding process for the new team members, helped the team with tasks
 - **Julia K.:**
-    - 
+    - work on the common backlog and code review.
 - **Julia N.:**
     - 
 - **Marina:**
@@ -49,7 +49,7 @@
 - **Nadia:**
     - work on the common backlog and code review.
 - **Julia K.:**
-    - 
+    - work on the common backlog, prepare 102 issue. 
 - **Julia N.:**
     - 
 - **Marina:**
