@@ -1,65 +1,44 @@
-# Stand up - 12 June 2023
-## Merged in main: 0 PR
-#### Did yesterday:
-- **Nadia:**
-    - was working on the common backlog, made code reviews.
-- **Julia K.:**
-    - prepare PR for 102 issue, work on new issue [] (after sprint planing).
-- **Julia N.:**
-    - 
-- **Marina:**
-    - 
-- **Alex:**
-    - I reviewed all the PRs I was assigned to as a reviewer, updated my PR blocker, and requested a review from the team.
-- **Ivan:**
-    - 
-#### Will do today:
-- **Nadia:**
-    - 
-- **Julia K.:**
-    - made code reviews.
-- **Julia N.:**
-    - 
-- **Marina:**
-    - 
-- **Alex:**
-    - 
-- **Ivan:**
-    - 
+# 12 June 2023 -  PR: 0 / SP: 0
 
-- Blockers: PR #115
-
-# Stand up - 9 June 2023
-## Merged in main: 1 PR
-#### Did yesterday:
-- **Nadia:**
-    - intro meeting and onboarding process for the new team members, helped the team with tasks
-- **Julia K.:**
-    - work on the common backlog and code review.
+### Did yesterday:
+- **Nadia:** was working on the common backlog, made code reviews, updated wiki pages .
+- **Julia K.:** prepare PR for 102 issue, work on new issue [] (after sprint planing).
 - **Julia N.:**
-    - 
 - **Marina:**
-    - 
-- **Alex:**
-    - Helped with onboarding new team members, created PR #115
+- **Alex:** I reviewed all the PRs I was assigned to as a reviewer, updated my PR blocker, and requested a review from the team.
 - **Ivan:**
-    - Familiarised with the project and repo. Started working on the issue [#98](https://github.com/ios-course/ironfoudation-team-project/issues/98).
-
-#### Will do today:
+### Will do today:
 - **Nadia:**
-    - work on the common backlog and code review.
-- **Julia K.:**
-    - work on the common backlog, prepare 102 issue. 
+- **Julia K.:** made code reviews.
 - **Julia N.:**
-    - 
 - **Marina:**
-    - 
 - **Alex:**
-    - updating my PR blocker #115
 - **Ivan:**
-    - Work on the issue [#98](https://github.com/ios-course/ironfoudation-team-project/issues/98). Plan to open PR in 1.5 - 2 hours.
 
-- 
+### Blockers: PR #115
+
+***
+
+# 9 June 2023  -  PR: 1 / SP: 0
+### Did yesterday:
+- **Nadia:** intro meeting and onboarding process for the new team members, helped the team with tasks
+- **Julia K.:** work on the common backlog and code review.
+- **Julia N.:**
+- **Marina:**
+- **Alex:** Helped with onboarding new team members, created PR #115
+- **Ivan:** Familiarised with the project and repo. Started working on the issue [#98](https://github.com/ios-course/ironfoudation-team-project/issues/98).
+
+### Will do today:
+- **Nadia:** work on the common backlog and code review.
+- **Julia K.:** work on the common backlog, prepare 102 issue. 
+- **Julia N.:**
+- **Marina:**
+- **Alex:** updating my PR blocker #115
+- **Ivan:** Work on the issue [#98](https://github.com/ios-course/ironfoudation-team-project/issues/98). Plan to open PR in 1.5 - 2 hours.
+
+### Blockers: PR #115
+
+***
 
 # Stand up - 8 June 2023
 ## Merged in main: 0 PR
