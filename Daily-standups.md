@@ -6,7 +6,7 @@
 - **Julia N.:**
 - **Marina:** completed [issue 130](https://github.com/ios-course/ironfoudation-team-project/issues/130), worked on [issue 129](https://github.com/ios-course/ironfoudation-team-project/issues/129)
 - **Alex:** I reviewed all the PRs I was assigned to as a reviewer, updated my PR blocker, and requested a review from the team.
-- **Ivan:**
+- **Ivan:** I worked on [#98](https://github.com/ios-course/ironfoudation-team-project/issues/98). Reviewed the PRs.
 ### Will do today:
 - **Nadia:** Prepare common backlog for sprint planning, help the team with current blockers.
 - **Julia K.:** prepare PR for [issue 102](https://github.com/ios-course/ironfoudation-team-project/issues/102) (after sprint planing), made code reviews.
