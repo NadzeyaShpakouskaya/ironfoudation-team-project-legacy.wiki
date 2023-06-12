@@ -2,14 +2,14 @@
 
 ### Did yesterday:
 - **Nadia:** was working on the common backlog, made code reviews, and updated wiki pages.
-- **Julia K.:** prepare PR for 139 issue, made code reviews, left a comment for some issues in the common back log.
+- **Julia K.:** prepare PR for #139 issue, made code reviews, left a comment for some issues in the common back log.
 - **Julia N.:**
 - **Marina:** completed [issue 130](https://github.com/ios-course/ironfoudation-team-project/issues/130), worked on [issue 129](https://github.com/ios-course/ironfoudation-team-project/issues/129)
 - **Alex:** I reviewed all the PRs I was assigned to as a reviewer, updated my PR blocker, and requested a review from the team.
 - **Ivan:**
 ### Will do today:
 - **Nadia:** Prepare common backlog for sprint planning, help the team with current blockers.
-- **Julia K.:** prepare PR for 102 issue (after sprint planing), made code reviews.
+- **Julia K.:** prepare PR for #102 issue (after sprint planing), made code reviews.
 - **Julia N.:**
 - **Marina:** work on [PR](https://github.com/ios-course/ironfoudation-team-project/pull/135), code reviews.
 - **Alex:**
