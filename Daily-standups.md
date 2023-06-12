@@ -4,14 +4,14 @@
 - **Nadia:** was working on the common backlog, made code reviews, updated wiki pages .
 - **Julia K.:** prepare PR for 102 issue, work on new issue [] (after sprint planing).
 - **Julia N.:**
-- **Marina:**
+- **Marina:** completed [issue 130](https://github.com/ios-course/ironfoudation-team-project/issues/130), worked on [issue 129](https://github.com/ios-course/ironfoudation-team-project/issues/129)
 - **Alex:** I reviewed all the PRs I was assigned to as a reviewer, updated my PR blocker, and requested a review from the team.
 - **Ivan:**
 ### Will do today:
 - **Nadia:**
 - **Julia K.:** made code reviews.
 - **Julia N.:**
-- **Marina:**
+- **Marina:** work on [PR](https://github.com/ios-course/ironfoudation-team-project/pull/135), code reviews.
 - **Alex:**
 - **Ivan:**
 
@@ -24,7 +24,7 @@
 - **Nadia:** intro meeting and onboarding process for the new team members, helped the team with tasks
 - **Julia K.:** work on the common backlog and code review.
 - **Julia N.:**
-- **Marina:**
+- **Marina:** got acquainted with the project and the repository.
 - **Alex:** Helped with onboarding new team members, created PR #115
 - **Ivan:** Familiarised with the project and repo. Started working on the issue [#98](https://github.com/ios-course/ironfoudation-team-project/issues/98).
 
@@ -32,7 +32,7 @@
 - **Nadia:** work on the common backlog and code review.
 - **Julia K.:** work on the common backlog, prepare 102 issue. 
 - **Julia N.:**
-- **Marina:**
+- **Marina:** work on 129, 130 issues.
 - **Alex:** updating my PR blocker #115
 - **Ivan:** Work on the issue [#98](https://github.com/ios-course/ironfoudation-team-project/issues/98). Plan to open PR in 1.5 - 2 hours.
 
