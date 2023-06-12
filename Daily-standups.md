@@ -16,7 +16,7 @@
 - **Ivan:**
 
 ### Blockers: PR #115
-
+### Merged PR: [#139](https://github.com/ios-course/ironfoudation-team-project/pull/139), [#136](https://github.com/ios-course/ironfoudation-team-project/pull/136).
 ***
 
 # 9 June 2023  -  PR: 1 / SP: 0
