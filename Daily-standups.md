@@ -2,7 +2,7 @@
 
 ### Did yesterday:
 - **Nadia:** was working on the common backlog, made code reviews, and updated wiki pages.
-- **Julia K.:** prepare PR for [issue 138](https://github.com/ios-course/ironfoudation-team-project/issues/138) issue, made code reviews, left a comment for some issues in the common back log.
+- **Julia K.:** prepare PR for [issue 138](https://github.com/ios-course/ironfoudation-team-project/issues/138), made code reviews, left a comment for some issues in the common back log.
 - **Julia N.:** fixed PR for [issue 127](https://github.com/ios-course/ironfoudation-team-project/pull/127/files)
 - **Marina:** completed [issue 130](https://github.com/ios-course/ironfoudation-team-project/issues/130), worked on [issue 129](https://github.com/ios-course/ironfoudation-team-project/issues/129)
 - **Alex:** I reviewed all the PRs I was assigned to as a reviewer, updated my PR blocker, and requested a review from the team.
