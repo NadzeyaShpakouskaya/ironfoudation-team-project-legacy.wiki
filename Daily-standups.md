@@ -4,7 +4,7 @@
 - **Nadia:** Prepared common backlog for sprint planning, and made code review.
 - **Julia K.:** Prepared PR for [issue 113](https://github.com/ios-course/ironfoudation-team-project/issues/113), made code review. 
 - **Julia N.:** 
-- **Marina:** [issue 129](https://github.com/ios-course/ironfoudation-team-project/issues/129), reviewed the code.
+- **Marina:** completed [issue 129](https://github.com/ios-course/ironfoudation-team-project/issues/129), reviewed the code.
 - **Alex:** 
 - **Ivan:** 
 ### Will do today:
