@@ -5,14 +5,14 @@
 - **Julia K.:** Prepared PR for [issue 113](https://github.com/ios-course/ironfoudation-team-project/issues/113), made code review. 
 - **Julia N.:** fixed PR for [issue 127](https://github.com/ios-course/ironfoudation-team-project/pull/127/files), worked on AC for issues in common backlog, made code review
 - **Marina:** completed [issue 129](https://github.com/ios-course/ironfoudation-team-project/issues/129), reviewed the code.
-- **Alex:** 
+- **Alex:** I worked on [PR](https://github.com/ios-course/ironfoudation-team-project/pull/115). Reviewed the PRs.
 - **Ivan:** I worked on [#98](https://github.com/ios-course/ironfoudation-team-project/issues/98). Reviewed the PRs.
 ### Will do today:
 - **Nadia:** Work on issue [#126](https://github.com/ios-course/ironfoudation-team-project/issues/128), [#128](https://github.com/ios-course/ironfoudation-team-project/issues/126), open PRs for them, and open PRs for issue (if blocker will be closed) [#84](https://github.com/ios-course/ironfoudation-team-project/issues/84), work on common backlog.
 - **Julia K.:** Open PR for [issue 113](https://github.com/ios-course/ironfoudation-team-project/issues/113), open PR for [issue 102](https://github.com/ios-course/ironfoudation-team-project/issues/102)(if blocker will be closed), made code review. 
 - **Julia N.:** will finish PR for [issue 127](https://github.com/ios-course/ironfoudation-team-project/pull/127/files), worked on issues in backlog with Nadia
 - **Marina:** work on the [issue 4](https://github.com/ios-course/ironfoudation-team-project/issues/4), code reviews.
-- **Alex:**
+- **Alex:** try to close and merge [PR](https://github.com/ios-course/ironfoudation-team-project/pull/115), open new PR for [issue 80](https://github.com/ios-course/ironfoudation-team-project/pull/80/files)
 - **Ivan:** Work on [#115](https://github.com/ios-course/ironfoudation-team-project/pull/115), complete work on #98.
 
 ### Blockers: [#115](https://github.com/ios-course/ironfoudation-team-project/pull/115)
@@ -33,7 +33,7 @@
 - **Julia K.:** prepare PR for [issue 102](https://github.com/ios-course/ironfoudation-team-project/issues/102) (after sprint planing), made code reviews.
 - **Julia N.:** will finish PR for [issue 127](https://github.com/ios-course/ironfoudation-team-project/pull/127/files), worked on issues in backlog with Nadia
 - **Marina:** work on [PR](https://github.com/ios-course/ironfoudation-team-project/pull/135), code reviews.
-- **Alex:**
+- **Alex:** work on [PR](https://github.com/ios-course/ironfoudation-team-project/pull/115), code reviews, work on PR for [issue 80](https://github.com/ios-course/ironfoudation-team-project/pull/80/files)
 - **Ivan:**
 
 ### Blockers: PR #115
