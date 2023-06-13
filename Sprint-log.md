@@ -4,9 +4,11 @@
 **Date:** 13.06.23, 08.00 GMT+3 - 20.06.23, 08.00 GMT+3
 
 **Main goal:** The user should be able to select how to run the app - as a pet owner or a pet sitter.
-Add the ability for pet owners to get real (actual) information about pet sitters, which was added by petsitters on their own.
 
-**Story points: 30** + one more epic task is not estimated yet
+Start working on the feature that allows owners to see the actual information about pet sitters, that was provided by real pet sitters.
+For this sprint, we should implement the ability for the sitters to add/edit their information that will be stored at the backend.
+
+**Story points: 30**
 
 **Planned tasks for the sprint:**
 [Tasks for Sprint#7](https://github.com/ios-course/ironfoudation-team-project/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+%237%22)
