@@ -3,16 +3,10 @@
 
 **Date:** 13.06.23, 08.00 GMT+3 - 20.06.23, 08.00 GMT+3
 
-**Main goal:** Add the ability for pet owners to get real (actual) information about pet sitters, which was added by petsitters on their own.
+**Main goal:** The user should be able to select how to run the app - as a pet owner or a pet sitter.
+Add the ability for pet owners to get real (actual) information about pet sitters, which was added by petsitters on their own.
 
-Have to do (implement):
-* Backend (simple version).
-* Implement a network layer to send data to or get data from the backend.
-* For pet sitters, add the ability to post their info in our app. 
-* For pet owners, add the ability to see the list of sitters, that posted their information.
-
-
-**Story points: not estimated yet**
+**Story points: 30** + one more epic task is not estimated yet
 
 **Planned tasks for the sprint:**
 [Tasks for Sprint#7](https://github.com/ios-course/ironfoudation-team-project/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+%237%22)
@@ -20,7 +14,7 @@ Have to do (implement):
 ***
 
 
-### Sprint #6
+### Sprint #6 - FAILED!
 
 **Date:** 06.06.23, 08.00 GMT+3 - 13.06.23, 08.00 GMT+3
 
@@ -28,7 +22,7 @@ Have to do (implement):
  - The I am an owner button on the `Log in screen` redirects to the main tab screen for a pet owner; 
  - the I am a sitter button redirects to the main tab screen for a pet sitter.
 
-**Story points: 14**
+**Story points: 14, done 2**
 
 **Planned tasks for the sprint:**
 [Tasks for Sprint#6](https://github.com/ios-course/ironfoudation-team-project/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+%236%22)
