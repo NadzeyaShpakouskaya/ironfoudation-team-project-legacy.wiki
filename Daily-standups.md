@@ -6,14 +6,14 @@
 - **Julia N.:** 
 - **Marina:** completed [issue 129](https://github.com/ios-course/ironfoudation-team-project/issues/129), reviewed the code.
 - **Alex:** 
-- **Ivan:** 
+- **Ivan:** I worked on [#98](https://github.com/ios-course/ironfoudation-team-project/issues/98). Reviewed the PRs.
 ### Will do today:
 - **Nadia:** Work on issue [#126](https://github.com/ios-course/ironfoudation-team-project/issues/128), [#128](https://github.com/ios-course/ironfoudation-team-project/issues/126), open PRs for them, and open PRs for issue (if blocker will be closed) [#84](https://github.com/ios-course/ironfoudation-team-project/issues/84), work on common backlog.
 - **Julia K.:** Open PR for [issue 113](https://github.com/ios-course/ironfoudation-team-project/issues/113), open PR for [issue 102](https://github.com/ios-course/ironfoudation-team-project/issues/102)(if blocker will be closed), made code review. 
 - **Julia N.:** 
 - **Marina:** 
 - **Alex:**
-- **Ivan:**
+- **Ivan:** Work on [#115](https://github.com/ios-course/ironfoudation-team-project/pull/115), complete work on #98.
 
 ### Blockers: 
 ### Merged PR: 
