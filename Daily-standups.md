@@ -18,7 +18,7 @@
 
 ***
 
-# 13 June 2023 -  PR: 4 / SP: 0
+# 13 June 2023 -  PR: 4 / SP: 2
 
 ### Did yesterday:
 - **Nadia:** Prepared common backlog for sprint planning, and made code review.
