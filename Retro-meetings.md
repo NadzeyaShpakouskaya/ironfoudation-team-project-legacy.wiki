@@ -6,7 +6,7 @@
 - 
 
 ### What went not so good?
-- 
+- we need to think about creating views before the viewmodels, so that it is clearer what the view will do
 
 ### Action items
 - [ ] 
