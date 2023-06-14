@@ -36,7 +36,6 @@
 - **Ivan:** Work on [#115](https://github.com/ios-course/ironfoudation-team-project/pull/115), complete work on #98.
 
 ### Blockers: [#115](https://github.com/ios-course/ironfoudation-team-project/pull/115)
-### Merged PR: -
 
 ***
 # 12 June 2023 -  PR: 0 / SP: 0
