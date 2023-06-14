@@ -9,7 +9,7 @@
 - **Ivan:**
 ### Will do today:
 - **Nadia:** 
-- **Julia K.:** Open PR for [issue 113](https://github.com/ios-course/ironfoudation-team-project/issues/113), worked on the PR for [issue 102](https://github.com/ios-course/ironfoudation-team-project/issues/102)(if blocker will be closed), made code review. 
+- **Julia K.:** Open PR for [issue 113](https://github.com/ios-course/ironfoudation-team-project/issues/113), worked on the PR for [issue 102](https://github.com/ios-course/ironfoudation-team-project/issues/102), made code review. 
 - **Julia N.:** 
 - **Marina:** 
 - **Alex:**
