@@ -3,14 +3,14 @@
 ### Did yesterday:
 - **Nadia:** Was working on issue [#126](https://github.com/ios-course/ironfoudation-team-project/issues/126) and merged PR, opened PRs for issues [#84](https://github.com/ios-course/ironfoudation-team-project/issues/84) and [#85](https://github.com/ios-course/ironfoudation-team-project/issues/85), work on common backlog.
 - **Julia K.:** opened PR for [issue 102](https://github.com/ios-course/ironfoudation-team-project/issues/102).
-- **Julia N.:** 
+- **Julia N.:** finished [issue 127](https://github.com/ios-course/ironfoudation-team-project/pull/127/files), finished AC for issue [#140](https://github.com/ios-course/ironfoudation-team-project/issues/140)
 - **Marina:**
 - **Alex:** 
 - **Ivan:**
 ### Will do today:
 - **Nadia:** Work on the issue [#128](https://github.com/ios-course/ironfoudation-team-project/issues/128), make changes for opened PRs (if needed), take a new issue from sprint backlog, work on common backlog and made code review.
 - **Julia K.:** open PR for [issue 113](https://github.com/ios-course/ironfoudation-team-project/issues/113), worked on the PR for [issue 102](https://github.com/ios-course/ironfoudation-team-project/issues/102), made code review. 
-- **Julia N.:** 
+- **Julia N.:** will work on issue [#112](https://github.com/ios-course/ironfoudation-team-project/issues/112)
 - **Marina:** 
 - **Alex:**
 - **Ivan:** 
