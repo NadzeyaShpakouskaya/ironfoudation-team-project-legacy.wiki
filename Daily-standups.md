@@ -1,4 +1,4 @@
-# 14 June 2023 -  PR: 2 / SP: 
+# 14 June 2023 -  PR: / SP: 
 
 ### Did yesterday:
 - **Nadia:** Was working on issue [#126](https://github.com/ios-course/ironfoudation-team-project/issues/126) and merged PR, opened PRs for issues [#84](https://github.com/ios-course/ironfoudation-team-project/issues/84) and [#85](https://github.com/ios-course/ironfoudation-team-project/issues/85), work on common backlog.
@@ -18,7 +18,7 @@
 
 ***
 
-# 13 June 2023 -  PR: 4 / SP: 2
+# 13 June 2023 -  PR: 5 / SP: 6
 
 ### Did yesterday:
 - **Nadia:** Prepared common backlog for sprint planning, and made code review.
@@ -36,9 +36,11 @@
 - **Ivan:** Work on [#115](https://github.com/ios-course/ironfoudation-team-project/pull/115), complete work on #98.
 
 ### Blockers: [#115](https://github.com/ios-course/ironfoudation-team-project/pull/115)
+### Merged: [#149](https://github.com/ios-course/ironfoudation-team-project/issues/149), [#127](https://github.com/ios-course/ironfoudation-team-project/issues/127), [#128](https://github.com/ios-course/ironfoudation-team-project/issues/128), [#148](https://github.com/ios-course/ironfoudation-team-project/issues/148), [#115](https://github.com/ios-course/ironfoudation-team-project/issues/115)
 
 ***
-# 12 June 2023 -  PR: 0 / SP: 0
+
+# 12 June 2023 -  PR: 1 / SP: 0
 
 ### Did yesterday:
 - **Nadia:** was working on the common backlog, made code reviews, and updated wiki pages.
@@ -56,10 +58,11 @@
 - **Ivan:**
 
 ### Blockers: PR #115
-### Merged PR: [#139](https://github.com/ios-course/ironfoudation-team-project/pull/139), [#136](https://github.com/ios-course/ironfoudation-team-project/pull/136).
+### Merged PR: [#135](https://github.com/ios-course/ironfoudation-team-project/issues/135).
+
 ***
 
-# 9 June 2023  -  PR: 1 / SP: 0
+# 9 June 2023  -  PR: 2 / SP: 0
 ### Did yesterday:
 - **Nadia:** intro meeting and onboarding process for the new team members, helped the team with tasks
 - **Julia K.:** work on the common backlog and code review.
@@ -78,6 +81,7 @@
 
 ### Blockers: PR #115
 
+### Merged: [#139](https://github.com/ios-course/ironfoudation-team-project/pull/139), [#136](https://github.com/ios-course/ironfoudation-team-project/pull/136).
 ***
 
 # Stand up - 8 June 2023
