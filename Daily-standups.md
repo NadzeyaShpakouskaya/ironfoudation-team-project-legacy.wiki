@@ -1,3 +1,24 @@
+# 14 June 2023 -  PR:  / SP: 
+
+### Did yesterday:
+- **Nadia:** 
+- **Julia K.:** opened PR for [issue 102](https://github.com/ios-course/ironfoudation-team-project/issues/102).
+- **Julia N.:** 
+- **Marina:**
+- **Alex:** 
+- **Ivan:**
+### Will do today:
+- **Nadia:** 
+- **Julia K.:** Open PR for [issue 113](https://github.com/ios-course/ironfoudation-team-project/issues/113), worked on the PR for [issue 102](https://github.com/ios-course/ironfoudation-team-project/issues/102)(if blocker will be closed), made code review. 
+- **Julia N.:** 
+- **Marina:** 
+- **Alex:**
+- **Ivan:** 
+### Blockers:
+### Merged PR: -
+
+***
+
 # 13 June 2023 -  PR: 0 / SP: 0
 
 ### Did yesterday:
