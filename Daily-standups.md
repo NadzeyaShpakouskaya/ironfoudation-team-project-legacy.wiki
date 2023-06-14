@@ -15,7 +15,6 @@
 - **Alex:** try to finish [PR#157](https://github.com/ios-course/ironfoudation-team-project/pull/157), work with new issue
 - **Ivan:** work on [#78](https://github.com/ios-course/ironfoudation-team-project/issues/78).
 ### Blockers:
-### Merged PR: 3
 
 ***
 
