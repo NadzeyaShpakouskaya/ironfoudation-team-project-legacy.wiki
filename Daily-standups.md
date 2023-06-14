@@ -1,4 +1,4 @@
-# 14 June 2023 -  PR: 4 / SP: 
+# 14 June 2023 -  PR: 2 / SP: 
 
 ### Did yesterday:
 - **Nadia:** Was working on issue [#126](https://github.com/ios-course/ironfoudation-team-project/issues/126) and merged PR, opened PRs for issues [#84](https://github.com/ios-course/ironfoudation-team-project/issues/84) and [#85](https://github.com/ios-course/ironfoudation-team-project/issues/85), work on common backlog.
