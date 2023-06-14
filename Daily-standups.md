@@ -1,14 +1,14 @@
 # 14 June 2023 -  PR:  / SP: 
 
 ### Did yesterday:
-- **Nadia:** 
+- **Nadia:** Was working on issue [#126](https://github.com/ios-course/ironfoudation-team-project/issues/126) and merged PR, opened PRs for issues [#84](https://github.com/ios-course/ironfoudation-team-project/issues/84) and [#85](https://github.com/ios-course/ironfoudation-team-project/issues/85), work on common backlog.
 - **Julia K.:** opened PR for [issue 102](https://github.com/ios-course/ironfoudation-team-project/issues/102).
 - **Julia N.:** 
 - **Marina:**
 - **Alex:** 
 - **Ivan:**
 ### Will do today:
-- **Nadia:** 
+- **Nadia:** Work on the issue [#128](https://github.com/ios-course/ironfoudation-team-project/issues/128), make changes for opened PRs (if needed), take a new issue from sprint backlog, work on common backlog and made code review.
 - **Julia K.:** open PR for [issue 113](https://github.com/ios-course/ironfoudation-team-project/issues/113), worked on the PR for [issue 102](https://github.com/ios-course/ironfoudation-team-project/issues/102), made code review. 
 - **Julia N.:** 
 - **Marina:** 
