@@ -2,7 +2,7 @@
 
 ### Did yesterday:
 - **Nadia:**
-- **Julia K.:**
+- **Julia K.:** finished issue [#102](https://github.com/ios-course/ironfoudation-team-project/issues/102)
 - **Julia N.:** worked on issue [#112](https://github.com/ios-course/ironfoudation-team-project/issues/112)
 - **Marina:**
 - **Alex:** 
