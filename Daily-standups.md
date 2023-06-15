@@ -6,14 +6,14 @@
 - **Julia N.:** worked on issue [#112](https://github.com/ios-course/ironfoudation-team-project/issues/112)
 - **Marina:**
 - **Alex:** 
-- **Ivan:** 
+- **Ivan:** started work on issue [#78](https://github.com/ios-course/ironfoudation-team-project/issues/78).
 ### Will do today:
 - **Nadia:** continue to work on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), code review, work with backlog.
 - **Julia K.:** opened PR for [issue 113](https://github.com/ios-course/ironfoudation-team-project/issues/113), worked on the text for the next release [issue 107](https://github.com/ios-course/ironfoudation-team-project/issues/107).
 - **Julia N.:**
 - **Marina:** 
 - **Alex:** 
-- **Ivan:** 
+- **Ivan:** Complete work on [#78](https://github.com/ios-course/ironfoudation-team-project/issues/78). Work to complete with release 0.3.0.
 ### Blockers:
 
 ***
