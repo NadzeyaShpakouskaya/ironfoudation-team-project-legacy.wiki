@@ -4,7 +4,7 @@
 - **Nadia:** was working on issues [#84](https://github.com/ios-course/ironfoudation-team-project/issues/84) and [#85](https://github.com/ios-course/ironfoudation-team-project/issues/85), merged PR to close them, starting to work on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), made code review.
 - **Julia K.:** finished issue [#102](https://github.com/ios-course/ironfoudation-team-project/issues/102)
 - **Julia N.:** finished issue [#112](https://github.com/ios-course/ironfoudation-team-project/issues/112)
-- **Marina:** started work on [issue 123](https://github.com/ios-course/ironfoudation-team-project/issues/123).
+- **Marina:** started work on [issue 123](https://github.com/ios-course/ironfoudation-team-project/issues/123), made code review.
 - **Alex:** 
 - **Ivan:** started work on issue [#78](https://github.com/ios-course/ironfoudation-team-project/issues/78).
 ### Will do today:
