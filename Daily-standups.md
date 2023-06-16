@@ -18,7 +18,7 @@
 
 ***
 
-# 15 June 2023 -  PR: / SP: 
+# 15 June 2023 -  PR: 2 / SP: 
 
 ### Did yesterday:
 - **Nadia:** was working on issues [#84](https://github.com/ios-course/ironfoudation-team-project/issues/84) and [#85](https://github.com/ios-course/ironfoudation-team-project/issues/85), merged PR to close them, starting to work on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), made code review.
@@ -35,7 +35,7 @@
 - **Alex:** 
 - **Ivan:** Complete work on [#78](https://github.com/ios-course/ironfoudation-team-project/issues/78). Work to complete with release 0.3.0.
 ### Blockers:
-
+### Merged: [#157](https://github.com/ios-course/ironfoudation-team-project/issues/157), [#160](https://github.com/ios-course/ironfoudation-team-project/issues/160).
 ***
 
 # 14 June 2023 -  PR: 3 / SP: 
