@@ -1,14 +1,14 @@
 # 16 June 2023 -  PR: / SP: 
 
 ### Did yesterday:
-- **Nadia:**
+- **Nadia:** worked on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), code review.
 - **Julia K.:** finished issue [#113](https://github.com/ios-course/ironfoudation-team-project/issues/113).
 - **Julia N.:** worked on issue [#114](https://github.com/ios-course/ironfoudation-team-project/issues/114), made code review.
 - **Marina:** completed [issue 4](https://github.com/ios-course/ironfoudation-team-project/issues/4), reviewed the code.
 - **Alex:** 
 - **Ivan:** worked on issue [#78](https://github.com/ios-course/ironfoudation-team-project/issues/78), started working on [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Will do today:
-- **Nadia:**
+- **Nadia:** work on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), will take a new issue,  code review.
 - **Julia K.:** will work on [issue 61](https://github.com/ios-course/ironfoudation-team-project/issues/113) and [issue 107](https://github.com/ios-course/ironfoudation-team-project/issues/107).
 - **Julia N.:** continue working on issue #114, will take e new issue.
 - **Marina:** work on [issue 123](https://github.com/ios-course/ironfoudation-team-project/issues/123), code review.
