@@ -2,18 +2,18 @@
 
 ### Did yesterday:
 - **Nadia:**
-- **Julia K.:** finished issue [113](https://github.com/ios-course/ironfoudation-team-project/issues/113).
+- **Julia K.:** finished issue [#113](https://github.com/ios-course/ironfoudation-team-project/issues/113).
 - **Julia N.:** worked on issue [#114](https://github.com/ios-course/ironfoudation-team-project/issues/114), made code review.
 - **Marina:** completed [issue 4](https://github.com/ios-course/ironfoudation-team-project/issues/4), reviewed the code.
 - **Alex:** 
-- **Ivan:** 
+- **Ivan:** worked on issue [#78](https://github.com/ios-course/ironfoudation-team-project/issues/78), started working on [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Will do today:
 - **Nadia:**
 - **Julia K.:** will work on [issue 61](https://github.com/ios-course/ironfoudation-team-project/issues/113) and [issue 107](https://github.com/ios-course/ironfoudation-team-project/issues/107).
 - **Julia N.:** continue working on issue #114, will take e new issue.
 - **Marina:**
 - **Alex:** 
-- **Ivan:**
+- **Ivan:** complete working on issue [#78](https://github.com/ios-course/ironfoudation-team-project/issues/78), work on [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Blockers:
 
 ***
