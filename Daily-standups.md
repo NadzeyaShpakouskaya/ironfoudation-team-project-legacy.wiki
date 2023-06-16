@@ -4,7 +4,7 @@
 - **Nadia:**
 - **Julia K.:** finished issue [113](https://github.com/ios-course/ironfoudation-team-project/issues/113).
 - **Julia N.:**
-- **Marina:**
+- **Marina:** completed [issue 4](https://github.com/ios-course/ironfoudation-team-project/issues/4), reviewed the code.
 - **Alex:** 
 - **Ivan:** 
 ### Will do today:
