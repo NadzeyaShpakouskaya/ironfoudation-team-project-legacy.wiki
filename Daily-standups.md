@@ -10,7 +10,7 @@
 ### Will do today:
 - **Nadia:** work on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), will take a new issue,  code review.
 - **Julia K.:** will work on [issue 61](https://github.com/ios-course/ironfoudation-team-project/issues/113) and [issue 107](https://github.com/ios-course/ironfoudation-team-project/issues/107).
-- **Julia N.:** continue working on issue #114, will take e new issue.
+- **Julia N.:** continue working on issue #114, will take a new issue.
 - **Marina:** work on [issue 123](https://github.com/ios-course/ironfoudation-team-project/issues/123), code review.
 - **Alex:** 
 - **Ivan:** complete working on issue [#78](https://github.com/ios-course/ironfoudation-team-project/issues/78), work on [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
