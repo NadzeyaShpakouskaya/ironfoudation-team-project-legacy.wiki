@@ -5,14 +5,14 @@
 - **Julia K.:** finished issue [#113](https://github.com/ios-course/ironfoudation-team-project/issues/113).
 - **Julia N.:** worked on issue [#114](https://github.com/ios-course/ironfoudation-team-project/issues/114), made code review.
 - **Marina:** completed [issue 4](https://github.com/ios-course/ironfoudation-team-project/issues/4), reviewed the code.
-- **Alex:** 
+- **Alex:** merged to main [PR#157](https://github.com/ios-course/ironfoudation-team-project/pull/157), open pr for issue [#120](https://github.com/ios-course/ironfoudation-team-project/issues/120)
 - **Ivan:** worked on issue [#78](https://github.com/ios-course/ironfoudation-team-project/issues/78), started working on [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Will do today:
 - **Nadia:** work on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), will take a new issue,  code review.
 - **Julia K.:** will work on [issue 61](https://github.com/ios-course/ironfoudation-team-project/issues/113) and [issue 107](https://github.com/ios-course/ironfoudation-team-project/issues/107).
 - **Julia N.:** continue working on issue #114, will take a new issue.
 - **Marina:** work on [issue 123](https://github.com/ios-course/ironfoudation-team-project/issues/123), code review.
-- **Alex:** 
+- **Alex:** Work on issue and try to finish [#120](https://github.com/ios-course/ironfoudation-team-project/issues/120), finish adding github workflow action for building project. Сhoose and start work with a new issue.
 - **Ivan:** complete working on issue [#78](https://github.com/ios-course/ironfoudation-team-project/issues/78), work on [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Blockers:
 
@@ -25,14 +25,14 @@
 - **Julia K.:** finished issue [#102](https://github.com/ios-course/ironfoudation-team-project/issues/102)
 - **Julia N.:** finished issue [#112](https://github.com/ios-course/ironfoudation-team-project/issues/112)
 - **Marina:** started work on [issue 123](https://github.com/ios-course/ironfoudation-team-project/issues/123), made code review.
-- **Alex:** 
+- **Alex:** worked on [PR#157](https://github.com/ios-course/ironfoudation-team-project/pull/157), work with new issue [#120](https://github.com/ios-course/ironfoudation-team-project/issues/120)
 - **Ivan:** started work on issue [#78](https://github.com/ios-course/ironfoudation-team-project/issues/78).
 ### Will do today:
 - **Nadia:** continue to work on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), code review, work with backlog.
 - **Julia K.:** opened PR for [issue 113](https://github.com/ios-course/ironfoudation-team-project/issues/113), worked on the text for the next release [issue 107](https://github.com/ios-course/ironfoudation-team-project/issues/107).
 - **Julia N.:** will work on issue [#114](https://github.com/ios-course/ironfoudation-team-project/issues/114)
 - **Marina:** work on [issue 123](https://github.com/ios-course/ironfoudation-team-project/issues/123), complete work on [issue 4](https://github.com/ios-course/ironfoudation-team-project/issues/4), code review.
-- **Alex:** 
+- **Alex:** try to merge(finish) on [PR#157](https://github.com/ios-course/ironfoudation-team-project/pull/157),open pr for new issue [#120](https://github.com/ios-course/ironfoudation-team-project/issues/120)
 - **Ivan:** Complete work on [#78](https://github.com/ios-course/ironfoudation-team-project/issues/78). Work to complete with release 0.3.0.
 ### Blockers:
 ### Merged: [#157](https://github.com/ios-course/ironfoudation-team-project/issues/157), [#160](https://github.com/ios-course/ironfoudation-team-project/issues/160).
