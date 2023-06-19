@@ -6,19 +6,19 @@
 - **Julia N.:**
 - **Marina:** 
 - **Alex:** 
-- **Ivan:**
+- **Ivan:** Worked on issue [#78](https://github.com/ios-course/ironfoudation-team-project/issues/78)
 ### Will do today:
 - **Nadia:** 
 - **Julia K.:** will work on [issue 61](https://github.com/ios-course/ironfoudation-team-project/issues/61) and [issue 107](https://github.com/ios-course/ironfoudation-team-project/issues/107).
 - **Julia N.:** 
 - **Marina:** 
 - **Alex:** 
-- **Ivan:** 
+- **Ivan:** Work on  `Request` object for NetworkService [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Blockers:
 
 ***
 
-# 16 June 2023 -  PR: / SP: 
+# 16 June 2023 -  PR: 2 / SP: 
 
 ### Did yesterday:
 - **Nadia:** worked on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), code review.
@@ -34,8 +34,9 @@
 - **Marina:** work on [issue 78](https://github.com/ios-course/ironfoudation-team-project/issues/78), code review.
 - **Alex:** Work on issue and try to finish [#120](https://github.com/ios-course/ironfoudation-team-project/issues/120), finish adding github workflow action for building project. Сhoose and start work with a new issue.
 - **Ivan:** complete working on issue [#78](https://github.com/ios-course/ironfoudation-team-project/issues/78), work on [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
-### Blockers:
 
+### Blockers: https://github.com/ios-course/ironfoudation-team-project/issues/165
+### Merged: [#162](https://github.com/ios-course/ironfoudation-team-project/issues/162), [#159](https://github.com/ios-course/ironfoudation-team-project/issues/159).
 ***
 
 # 15 June 2023 -  PR: 2 / SP: 
