@@ -3,14 +3,14 @@
 ### Did yesterday:
 - **Nadia:** 
 - **Julia K.:** opened PR for [issue 61](https://github.com/ios-course/ironfoudation-team-project/issues/113).
-- **Julia N.:**
+- **Julia N.:** worked on issue [#114](https://github.com/ios-course/ironfoudation-team-project/issues/114), made code review.
 - **Marina:** opened PR for [issue 165](https://github.com/ios-course/ironfoudation-team-project/issues/165).
 - **Alex:** 
 - **Ivan:** Worked on issue [#78](https://github.com/ios-course/ironfoudation-team-project/issues/78)
 ### Will do today:
 - **Nadia:** 
 - **Julia K.:** will work on [issue 61](https://github.com/ios-course/ironfoudation-team-project/issues/61) and [issue 107](https://github.com/ios-course/ironfoudation-team-project/issues/107).
-- **Julia N.:** 
+- **Julia N.:** going to open PR for [#114](https://github.com/ios-course/ironfoudation-team-project/issues/114), will work on tasks for the next sprint
 - **Marina:** 
 - **Alex:** 
 - **Ivan:** Work on  `Request` object for NetworkService [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
