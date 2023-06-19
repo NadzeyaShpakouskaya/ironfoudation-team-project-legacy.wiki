@@ -4,7 +4,7 @@
 - **Nadia:** 
 - **Julia K.:** opened PR for [issue 61](https://github.com/ios-course/ironfoudation-team-project/issues/113).
 - **Julia N.:**
-- **Marina:** 
+- **Marina:** opened PR for [issue 165](https://github.com/ios-course/ironfoudation-team-project/issues/165).
 - **Alex:** 
 - **Ivan:** Worked on issue [#78](https://github.com/ios-course/ironfoudation-team-project/issues/78)
 ### Will do today:
