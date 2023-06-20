@@ -8,7 +8,7 @@
 Start working on the feature that allows owners to see the actual information about pet sitters, that was provided by real pet sitters.
 For this sprint, we should implement the ability for the sitters to add/edit their information that will be stored at the backend.
 
-**Story points: 25**
+**Story points: 29**
 
 **Planned tasks for the sprint:**
 [Tasks for Sprint#7](https://github.com/ios-course/ironfoudation-team-project/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+%237%22)
@@ -24,7 +24,7 @@ For this sprint, we should implement the ability for the sitters to add/edit the
  - The I am an owner button on the `Log in screen` redirects to the main tab screen for a pet owner; 
  - the I am a sitter button redirects to the main tab screen for a pet sitter.
 
-**Story points: 14, done  12 **
+**Story points: 14, done  12**
 
 **Planned tasks for the sprint:**
 [Tasks for Sprint#6](https://github.com/ios-course/ironfoudation-team-project/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+%236%22)
