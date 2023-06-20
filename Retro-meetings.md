@@ -18,7 +18,7 @@
 [Link](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log#sprint-6) for the sprint description.
 
 ### What went well?
-- 
+- Communication between team members has improved and they initiate calls to get help when working with issues
 
 ### What went not so good?
 - we need to think about creating views before the viewmodels, so that it is clearer what the view will do
