@@ -16,7 +16,7 @@ For this sprint, we should implement the ability for the sitters to add/edit the
 ***
 
 
-### Sprint #6 
+### Sprint #6  - FAILED!
 
 **Date:** 06.06.23, 08.00 GMT+3 - 15.06.23, 08.00 GMT+3
 
@@ -24,7 +24,7 @@ For this sprint, we should implement the ability for the sitters to add/edit the
  - The I am an owner button on the `Log in screen` redirects to the main tab screen for a pet owner; 
  - the I am a sitter button redirects to the main tab screen for a pet sitter.
 
-**Story points: 14, done  ??? **
+**Story points: 14, done  12 **
 
 **Planned tasks for the sprint:**
 [Tasks for Sprint#6](https://github.com/ios-course/ironfoudation-team-project/issues?q=is%3Aopen+is%3Aissue+milestone%3A%22Sprint+%236%22)
@@ -32,7 +32,7 @@ For this sprint, we should implement the ability for the sitters to add/edit the
 ***
 
 
-### Sprint #5 - SUCCESSFULLY DONE!
+### Sprint #5 - SUCCESSED!
 
 **date:** 29.05.23, 12.00 GMT+3 - 05.06.23, 12.00 GMT+3
 
