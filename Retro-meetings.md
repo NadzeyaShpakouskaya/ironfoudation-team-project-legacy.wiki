@@ -21,15 +21,19 @@
 - Communication between team members has improved and they initiate calls to get help when working with issues
 
 ### What went not so good?
-- we need to think about creating views before the viewmodels, so that it is clearer what the view will do
-- we spend a lot of time on calls listening to a discussion of the implementation of some feature at a daily meeting
-* Daily standups are too long (30-45 minutes)
-* Failed release
-* PRs are still in progress for more than 2 days and have more than 2 iterations
+- We need to think about creating views before the viewmodels, so that it is clearer what the view will do
+- We spend a lot of time on calls listening to a discussion of the implementation of some feature at a daily meeting
+- Daily standups are too long (30-45 minutes)
+- Failed release
+- PRs are still in progress for more than 2 days and have more than 2 iterations
 
 
 ### Action items
-- [ ] 
+- [ ] Clearly track the number of closed tasks considering the days allocated for sprint - Vania, deadline: 21 June 2023.
+- [ ] If the PR-blockers were found, quickly and on the same day close it - team: 21 June 2023.
+- [ ] Create a general checklist for PR, update PR template, add a rule to check the description of PR(always clear) - Vania, Nadia deadline: 22 June 2023.
+- [ ] Revise all issues with ViewModels and Views and put the dependence of the view models on the views - Alex, deadline: 22 June 2023.
+- [ ] Leave feedback(LGTM with agree with others' comments) on PR even if there are already two reviewers with comments - team: 21 June 2023.
 
 ***
 
@@ -51,10 +55,10 @@
 - Friday afternoon lost, PR hangs until Monday Tuesday.
 
 ### Action items
-- [ ] Clearly track the number of closed tasks considering the days allocated for sprint - Vania, deadline: 9 June 2023.
-- [ ] If the PR-blockers was found, quickly and on the same day close it - team: 9 June 2023.
-- [ ] Before daily meeting each one fills in the Daily section on the wiki page - team: 9 June 2023.
-- [ ] Before everyday common backlog discussion responsible people reviews the backlog, does task priorities, split tasks into small subtask  - Nadia, Yuliya N. start with the next sprint 14 June 2023.
+- [x] Clearly track the number of closed tasks considering the days allocated for sprint - Vania, deadline: 9 June 2023.
+- [x] If the PR-blockers was found, quickly and on the same day close it - team: 9 June 2023.
+- [x] Before daily meeting each one fills in the Daily section on the wiki page - team: 9 June 2023.
+- [x] Before everyday common backlog discussion responsible people reviews the backlog, does task priorities, split tasks into small subtask  - Nadia, Yuliya N. start with the next sprint 14 June 2023.
 
 
 ***
