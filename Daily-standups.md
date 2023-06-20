@@ -3,14 +3,14 @@
 ### Did yesterday:
 - **Nadia:** 
 - **Julia K.:** 
-- **Julia N.:** 
+- **Julia N.:** worked on issues for the next sprint, made code review
 - **Marina:** completed [issue 165](https://github.com/ios-course/ironfoudation-team-project/issues/165) and [issue 78](https://github.com/ios-course/ironfoudation-team-project/issues/78)
 - **Alex:** 
 - **Ivan:**
 ### Will do today:
 - **Nadia:** 
 - **Julia K.:** 
-- **Julia N.:** 
+- **Julia N.:** going to open PR for [#114](https://github.com/ios-course/ironfoudation-team-project/issues/114), blocker PR [#164](https://github.com/ios-course/ironfoudation-team-project/pull/164), will work on tasks for the next sprint
 - **Marina:** 
 - **Alex:** 
 - **Ivan:** 
