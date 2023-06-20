@@ -1,7 +1,7 @@
 # 20 June 2023 -  PR: / SP: 
 
 ### Did yesterday:
-- **Nadia:** worked on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), discussion of the high-level implementation of network layer for epic task [#59](https://github.com/ios-course/ironfoudation-team-project/issues/59), code review.
+- **Nadia:** implenemtation and discussion of the high-level implementation of network layer for epic task [#59](https://github.com/ios-course/ironfoudation-team-project/issues/59), code review.
 - **Julia K.:** 
 - **Julia N.:** worked on issues for the next sprint, made code review
 - **Marina:** completed [issue 165](https://github.com/ios-course/ironfoudation-team-project/issues/165) and [issue 78](https://github.com/ios-course/ironfoudation-team-project/issues/78)
