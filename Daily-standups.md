@@ -8,7 +8,7 @@
 - **Alex:** 
 - **Ivan:**
 ### Will do today:
-- **Nadia:** worked on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), code review.
+- **Nadia:** work on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), code review.
 - **Julia K.:** 
 - **Julia N.:** going to open PR for [#114](https://github.com/ios-course/ironfoudation-team-project/issues/114), blocker PR [#164](https://github.com/ios-course/ironfoudation-team-project/pull/164), will work on tasks for the next sprint
 - **Marina:** 
