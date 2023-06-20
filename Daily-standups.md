@@ -13,7 +13,7 @@
 - **Julia N.:** going to open PR for [#114](https://github.com/ios-course/ironfoudation-team-project/issues/114), blocker PR [#164](https://github.com/ios-course/ironfoudation-team-project/pull/164), will work on tasks for the next sprint
 - **Marina:** 
 - **Alex:** 
-- **Ivan:** 
+- **Ivan:** Work on `Request` object for NetworkService [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Blockers:
 
 ***
