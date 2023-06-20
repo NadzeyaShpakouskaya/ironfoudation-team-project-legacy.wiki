@@ -5,14 +5,14 @@
 - **Julia K.:** completed [issue 107](https://github.com/ios-course/ironfoudation-team-project/issues/107).
 - **Julia N.:** worked on issues for the next sprint, made code review
 - **Marina:** completed [issue 165](https://github.com/ios-course/ironfoudation-team-project/issues/165) and [issue 78](https://github.com/ios-course/ironfoudation-team-project/issues/78)
-- **Alex:** 
+- **Alex:** try to merge PR for [issue 120](https://github.com/ios-course/ironfoudation-team-project/issues/165).
 - **Ivan:**
 ### Will do today:
 - **Nadia:** work on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), code review.
 - **Julia K.:** worked on [issue 61](https://github.com/ios-course/ironfoudation-team-project/issues/61).
 - **Julia N.:** going to open PR for [#114](https://github.com/ios-course/ironfoudation-team-project/issues/114), blocker PR [#164](https://github.com/ios-course/ironfoudation-team-project/pull/164), will work on tasks for the next sprint
 - **Marina:** 
-- **Alex:** 
+- **Alex:** try to merge PR for [issue 120](https://github.com/ios-course/ironfoudation-team-project/issues/165).
 - **Ivan:** Work on `Request` object for NetworkService [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Blockers:
 
@@ -25,14 +25,14 @@
 - **Julia K.:** opened PR for [issue 61](https://github.com/ios-course/ironfoudation-team-project/issues/61).
 - **Julia N.:** worked on issue [#114](https://github.com/ios-course/ironfoudation-team-project/issues/114), made code review.
 - **Marina:** opened PR for [issue 165](https://github.com/ios-course/ironfoudation-team-project/issues/165).
-- **Alex:** 
+- **Alex:** try to merge PR for [issue 120](https://github.com/ios-course/ironfoudation-team-project/issues/165).
 - **Ivan:** Worked on issue [#78](https://github.com/ios-course/ironfoudation-team-project/issues/78)
 ### Will do today:
 - **Nadia:** worked on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), discussion of the high-level implementation of network layer for epic task [#59](https://github.com/ios-course/ironfoudation-team-project/issues/59), code review.
 - **Julia K.:** will work on [issue 61](https://github.com/ios-course/ironfoudation-team-project/issues/61) and [issue 107](https://github.com/ios-course/ironfoudation-team-project/issues/107).
 - **Julia N.:** going to open PR for [#114](https://github.com/ios-course/ironfoudation-team-project/issues/114), will work on tasks for the next sprint
 - **Marina:** work on [issue 165](https://github.com/ios-course/ironfoudation-team-project/issues/165) and [issue 78](https://github.com/ios-course/ironfoudation-team-project/issues/78)
-- **Alex:** 
+- **Alex:** try to merge PR for [issue 120](https://github.com/ios-course/ironfoudation-team-project/issues/165).
 - **Ivan:** Work on  `Request` object for NetworkService [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Blockers:
 ### Merged: [#166](https://github.com/ios-course/ironfoudation-team-project/issues/166), [#167](https://github.com/ios-course/ironfoudation-team-project/issues/167), [#169](https://github.com/ios-course/ironfoudation-team-project/issues/169), [#171](https://github.com/ios-course/ironfoudation-team-project/issues/171).
