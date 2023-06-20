@@ -2,14 +2,14 @@
 
 ### Did yesterday:
 - **Nadia:** implenemtation and discussion of the high-level implementation of network layer for epic task [#59](https://github.com/ios-course/ironfoudation-team-project/issues/59), code review.
-- **Julia K.:** 
+- **Julia K.:** completed [issue 107](https://github.com/ios-course/ironfoudation-team-project/issues/107).
 - **Julia N.:** worked on issues for the next sprint, made code review
 - **Marina:** completed [issue 165](https://github.com/ios-course/ironfoudation-team-project/issues/165) and [issue 78](https://github.com/ios-course/ironfoudation-team-project/issues/78)
 - **Alex:** 
 - **Ivan:**
 ### Will do today:
 - **Nadia:** work on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), code review.
-- **Julia K.:** 
+- **Julia K.:** worked on [issue 61](https://github.com/ios-course/ironfoudation-team-project/issues/61).
 - **Julia N.:** going to open PR for [#114](https://github.com/ios-course/ironfoudation-team-project/issues/114), blocker PR [#164](https://github.com/ios-course/ironfoudation-team-project/pull/164), will work on tasks for the next sprint
 - **Marina:** 
 - **Alex:** 
@@ -22,7 +22,7 @@
 
 ### Did yesterday:
 - **Nadia:** worked on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), high-level implementation of network layer for epic task [#59](https://github.com/ios-course/ironfoudation-team-project/issues/59), code review.
-- **Julia K.:** opened PR for [issue 61](https://github.com/ios-course/ironfoudation-team-project/issues/113).
+- **Julia K.:** opened PR for [issue 61](https://github.com/ios-course/ironfoudation-team-project/issues/61).
 - **Julia N.:** worked on issue [#114](https://github.com/ios-course/ironfoudation-team-project/issues/114), made code review.
 - **Marina:** opened PR for [issue 165](https://github.com/ios-course/ironfoudation-team-project/issues/165).
 - **Alex:** 
