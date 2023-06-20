@@ -1,6 +1,6 @@
-## [NEXT] Retro for Sprint #7 - Tuesday, June 20th, 2023
+## [NEXT] Retro for Sprint #6 - Tuesday, June 20th, 2023
 
-[Link](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log#sprint-7) for the sprint description.
+[Link](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log#sprint-6) for the sprint description.
 
 ### What went well?
 - 
@@ -13,9 +13,9 @@
 
 ***
 
-## Retro for Sprint #6 - Friday, June 9th, 2023
+## Retro for Sprint #5 - Friday, June 9th, 2023
 
-[Link](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log#sprint-6) for the sprint description.
+[Link](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log#sprint-5) for the sprint description.
 
 ### What went well?
 - Easy to work on tasks, when they are described in detail and split into small subtasks.
