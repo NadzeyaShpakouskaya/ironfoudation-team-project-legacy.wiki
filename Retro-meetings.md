@@ -23,6 +23,10 @@
 ### What went not so good?
 - we need to think about creating views before the viewmodels, so that it is clearer what the view will do
 - we spend a lot of time on calls listening to a discussion of the implementation of some feature at a daily meeting
+* Daily standups are too long (30-45 minutes)
+* Failed release
+* PRs are still in progress for more than 2 days and have more than 2 iterations
+
 
 ### Action items
 - [ ] 
