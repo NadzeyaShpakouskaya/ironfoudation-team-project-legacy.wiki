@@ -3,10 +3,7 @@
 
 **Date:** 16.06.23, 08.00 GMT+3 - 27.06.23, 08.00 GMT+3
 
-**Main goal:** The user should be able to select how to run the app - as a pet owner or a pet sitter.
-
-Start working on the feature that allows owners to see the actual information about pet sitters, that was provided by real pet sitters.
-For this sprint, we should implement the ability for the sitters to add/edit their information that will be stored at the backend.
+**Main goal:**  Add the ability for pet owners to get real (actual) information about pet sitters, which was added by petsitters on their own.
 
 **Story points: 29**
 
