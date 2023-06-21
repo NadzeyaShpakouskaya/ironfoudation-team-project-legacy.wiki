@@ -1,3 +1,23 @@
+# 21 June 2023 -  PR: / SP: 
+
+### Did yesterday:
+- **Nadia:** 
+- **Julia K.:** completed [issue 61](https://github.com/ios-course/ironfoudation-team-project/issues/61).
+- **Julia N.:** 
+- **Marina:**
+- **Alex:**
+- **Ivan:**
+### Will do today:
+- **Nadia:**
+- **Julia K.:** will start to work on [issue 123](https://github.com/ios-course/ironfoudation-team-project/issues/123), [issue 144](https://github.com/ios-course/ironfoudation-team-project/issues/144).
+- **Julia N.:**
+- **Marina:** 
+- **Alex:**
+- **Ivan:** 
+### Blockers:
+
+***
+
 # 20 June 2023 -  PR: / SP: 
 
 ### Did yesterday:
