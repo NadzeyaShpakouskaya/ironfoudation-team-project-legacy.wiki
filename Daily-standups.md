@@ -4,7 +4,7 @@
 - **Nadia:** worked on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), code review.
 - **Julia K.:** completed [issue 61](https://github.com/ios-course/ironfoudation-team-project/issues/61).
 - **Julia N.:** 
-- **Marina:**
+- **Marina:** helped Alex complete the [issue 120](https://github.com/ios-course/ironfoudation-team-project/issues/120), reviewed the code, started working on the [issue 172](https://github.com/ios-course/ironfoudation-team-project/issues/172)
 - **Alex:**
 - **Ivan:**
 ### Will do today:
