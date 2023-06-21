@@ -31,7 +31,7 @@
 - **Nadia:** work on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), code review.
 - **Julia K.:** worked on [issue 61](https://github.com/ios-course/ironfoudation-team-project/issues/61).
 - **Julia N.:** going to open PR for [#114](https://github.com/ios-course/ironfoudation-team-project/issues/114), blocker PR [#164](https://github.com/ios-course/ironfoudation-team-project/pull/164), will work on tasks for the next sprint
-- **Marina:** 
+- **Marina:** help Alex complete [issue 120](https://github.com/ios-course/ironfoudation-team-project/issues/120), code review.
 - **Alex:** try to merge PR for [issue 120](https://github.com/ios-course/ironfoudation-team-project/issues/165).
 - **Ivan:** Work on `Request` object for NetworkService [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Blockers:
