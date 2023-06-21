@@ -11,7 +11,7 @@
 - **Nadia:** work on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), code review, backlog discussion.
 - **Julia K.:** will start to work on [issue 123](https://github.com/ios-course/ironfoudation-team-project/issues/123), [issue 144](https://github.com/ios-course/ironfoudation-team-project/issues/144).
 - **Julia N.:**
-- **Marina:** 
+- **Marina:** work on [issue 172](https://github.com/ios-course/ironfoudation-team-project/issues/172), code review
 - **Alex:**
 - **Ivan:** 
 ### Blockers:
