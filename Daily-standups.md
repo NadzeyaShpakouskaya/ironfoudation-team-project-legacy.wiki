@@ -18,7 +18,7 @@
 
 ***
 
-# 20 June 2023 -  PR: / SP: 
+# 20 June 2023 -  PR: 2 / SP: 4
 
 ### Did yesterday:
 - **Nadia:** implenemtation and discussion of the high-level implementation of network layer for epic task [#59](https://github.com/ios-course/ironfoudation-team-project/issues/59), code review.
@@ -35,7 +35,7 @@
 - **Alex:** try to merge PR for [issue 120](https://github.com/ios-course/ironfoudation-team-project/issues/165).
 - **Ivan:** Work on `Request` object for NetworkService [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Blockers:
-
+### Merged: [#1](https://github.com/ios-course/simple-network-service/pull/1), [#164](https://github.com/ios-course/ironfoudation-team-project/issues/164).
 ***
 
 # 19 June 2023 - PR: 4 / SP 2: 
