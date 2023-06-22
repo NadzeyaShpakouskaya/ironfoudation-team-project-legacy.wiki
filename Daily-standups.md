@@ -6,14 +6,14 @@
 - **Julia N.:**
 - **Marina:**
 - **Alex:**
-- **Ivan:**
+- **Ivan:** Worked on `Request` object for NetworkService [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Will do today:
 - **Nadia:** work on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), code review, open PRs, code review.
 - **Julia K.:** continue working on [issue 123](https://github.com/ios-course/ironfoudation-team-project/issues/123), code review
 - **Julia N.:** 
-- **Marina:**
+- **Marina:** 
 - **Alex:**
-- **Ivan:** 
+- **Ivan:** Work on the issue [#122](https://github.com/ios-course/ironfoudation-team-project/issues/122), complete with [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Blockers:
 
 ***
