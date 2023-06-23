@@ -1,3 +1,22 @@
+# 23 June 2023 -  PR: / SP: 
+
+### Did yesterday:
+- **Nadia:** 
+- **Julia K.:** continue working on [issue 5](https://github.com/ios-course/simple-network-service/issues/5).
+- **Julia N.:** 
+- **Marina:**
+- **Alex:**
+- **Ivan:** 
+- **Nadia:** 
+- **Julia K.:** continue working on PR [issue 5](https://github.com/ios-course/simple-network-service/issues/5).
+- **Julia N.:**
+- **Marina:** 
+- **Alex:**
+- **Ivan:** 
+### Blockers:
+
+***
+
 # 22 June 2023 -  PR: / SP: 
 
 ### Did yesterday:
