@@ -6,14 +6,14 @@
 - **Julia N.:** 
 - **Marina:** worked on the [PR](https://github.com/ios-course/ironfoudation-team-project/pull/192) and merged it, code review.
 - **Alex:**
-- **Ivan:** 
+- **Ivan:** Worked on `Request` object for NetworkService [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Will do today:
 - **Nadia:** work on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124) and open PRs.
 - **Julia K.:** continue working on PR [issue 5](https://github.com/ios-course/simple-network-service/issues/5).
 - **Julia N.:**
 - **Marina:** take a new issue.
 - **Alex:**
-- **Ivan:** 
+- **Ivan:** Complete with [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Blockers:
 
 ***
