@@ -24,14 +24,14 @@
 - **Nadia:** worked on the task [#121](https://github.com/ios-course/ironfoudation-team-project/issues/121), code review, backlog discussion.
 - **Julia K.:** opened PR on [issue 123](https://github.com/ios-course/ironfoudation-team-project/issues/123).
 - **Julia N.:** no updates
-- **Marina:**
+- **Marina:** worked on the [issue 172](https://github.com/ios-course/ironfoudation-team-project/issues/172), opened PR for this issue, code review
 - **Alex:**
 - **Ivan:** Worked on `Request` object for NetworkService [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Will do today:
 - **Nadia:** work on task [#121](https://github.com/ios-course/ironfoudation-team-project/issues/121), [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124) open PRs, code review.
 - **Julia K.:** continue working on [issue 123](https://github.com/ios-course/ironfoudation-team-project/issues/123), code review
 - **Julia N.:** will complete PR for [#114](https://github.com/ios-course/ironfoudation-team-project/issues/114
-- **Marina:** 
+- **Marina:** work on the [PR](https://github.com/ios-course/ironfoudation-team-project/pull/192), code review.
 - **Alex:**
 - **Ivan:** Work on the issue [#122](https://github.com/ios-course/ironfoudation-team-project/issues/122), complete with [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Blockers:
@@ -43,14 +43,14 @@
 - **Nadia:** worked on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), code review.
 - **Julia K.:** completed [issue 61](https://github.com/ios-course/ironfoudation-team-project/issues/61).
 - **Julia N.:** worked on issues for the next sprint, made code review
-- **Marina:** helped Alex complete the [issue 120](https://github.com/ios-course/ironfoudation-team-project/issues/120), reviewed the code, started working on the [issue 172](https://github.com/ios-course/ironfoudation-team-project/issues/172)
+- **Marina:** helped Alex complete the [issue 120](https://github.com/ios-course/ironfoudation-team-project/issues/120), reviewed the code.
 - **Alex:**
 - **Ivan:** Worked on `Request` object for NetworkService [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132), helped Julia K. with PR.
 ### Will do today:
 - **Nadia:** work on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), code review, backlog discussion.
 - **Julia K.:** will start to work on [issue 123](https://github.com/ios-course/ironfoudation-team-project/issues/123), [issue 144](https://github.com/ios-course/ironfoudation-team-project/issues/144).
 - **Julia N.:** will open PR for [#114](https://github.com/ios-course/ironfoudation-team-project/issues/114)
-- **Marina:** work on [issue 172](https://github.com/ios-course/ironfoudation-team-project/issues/172), code review
+- **Marina:** start working on [issue 172](https://github.com/ios-course/ironfoudation-team-project/issues/172), code review.
 - **Alex:**
 - **Ivan:** Complete [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132), take new task.
 ### Blockers:
