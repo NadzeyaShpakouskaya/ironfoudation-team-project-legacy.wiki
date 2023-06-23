@@ -18,27 +18,28 @@
 
 ***
 
-# 22 June 2023 -  PR: / SP: 
+# 22 June 2023 -  PR: 2 / SP: 2
 
 ### Did yesterday:
 - **Nadia:** worked on the task [#121](https://github.com/ios-course/ironfoudation-team-project/issues/121), code review, backlog discussion.
 - **Julia K.:** opened PR on [issue 123](https://github.com/ios-course/ironfoudation-team-project/issues/123).
 - **Julia N.:** no updates
-- **Marina:** worked on the [issue 172](https://github.com/ios-course/ironfoudation-team-project/issues/172), opened PR for this issue, code review
+- **Marina:**
 - **Alex:**
 - **Ivan:** Worked on `Request` object for NetworkService [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Will do today:
 - **Nadia:** work on task [#121](https://github.com/ios-course/ironfoudation-team-project/issues/121), [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124) open PRs, code review.
 - **Julia K.:** continue working on [issue 123](https://github.com/ios-course/ironfoudation-team-project/issues/123), code review
 - **Julia N.:** will complete PR for [#114](https://github.com/ios-course/ironfoudation-team-project/issues/114
-- **Marina:** work on the [PR](https://github.com/ios-course/ironfoudation-team-project/pull/192), code review.
+- **Marina:** 
 - **Alex:**
 - **Ivan:** Work on the issue [#122](https://github.com/ios-course/ironfoudation-team-project/issues/122), complete with [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Blockers:
+### Merged: [#188](https://github.com/ios-course/ironfoudation-team-project/issues/188), [#194](https://github.com/ios-course/ironfoudation-team-project/issues/194).
 
 ***
-# 21 June 2023 -  PR: / SP: 
 
+# 21 June 2023 -  PR: 0 / SP: 
 ### Did yesterday:
 - **Nadia:** worked on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124), code review.
 - **Julia K.:** completed [issue 61](https://github.com/ios-course/ironfoudation-team-project/issues/61).
