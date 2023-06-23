@@ -4,7 +4,7 @@
 - **Nadia:**  worked on task [#121](https://github.com/ios-course/ironfoudation-team-project/issues/121) and merged PR, worked on task [#178](https://github.com/ios-course/ironfoudation-team-project/issues/178) and merged PR.
 - **Julia K.:** continue working on [issue 5](https://github.com/ios-course/simple-network-service/issues/5).
 - **Julia N.:** 
-- **Marina:** worked on the [PR](https://github.com/ios-course/ironfoudation-team-project/pull/192) and completed it, code review.
+- **Marina:** worked on the [PR](https://github.com/ios-course/ironfoudation-team-project/pull/192) and merged it, code review.
 - **Alex:**
 - **Ivan:** 
 ### Will do today:
