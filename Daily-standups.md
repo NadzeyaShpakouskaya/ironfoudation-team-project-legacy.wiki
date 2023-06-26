@@ -11,7 +11,7 @@
 - **Nadia:** work on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124) and open PRs.
 - **Julia K.:** continue working on PR [issue 5](https://github.com/ios-course/simple-network-service/issues/5).
 - **Julia N.:** finish PR for [#114](https://github.com/ios-course/ironfoudation-team-project/issues/114) and take help to complete Nadia's task.
-- **Marina:** take a new issue.
+- **Marina:** work on the [PR 4](https://github.com/ios-course/simple-network-service/pull/4).
 - **Alex:**
 - **Ivan:** Complete with [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Blockers:
