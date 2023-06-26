@@ -6,19 +6,19 @@
 - **Julia N.:** finished PR for [#114](https://github.com/ios-course/ironfoudation-team-project/issues/114)
 - **Marina:** worked on the [PR 4](https://github.com/ios-course/simple-network-service/pull/4).
 - **Alex:**
-- **Ivan:** 
+- **Ivan:** Worked on `Request` object for NetworkService [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Will do today:
 - **Nadia:** 
 - **Julia K.:** 
 - **Julia N.:** work on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124)
 - **Marina:** merge [PR 4](https://github.com/ios-course/simple-network-service/pull/4).
 - **Alex:**
-- **Ivan:** 
-### Blockers:
+- **Ivan:** Complete with [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
+### Blockers: [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 
 ***
 
-# 23 June 2023 -  PR: / SP: 
+# 23 June 2023 -  PR: 1 / SP: 1
 
 ### Did yesterday:
 - **Nadia:**  worked on task [#121](https://github.com/ios-course/ironfoudation-team-project/issues/121) and merged PR, worked on task [#178](https://github.com/ios-course/ironfoudation-team-project/issues/178) and merged PR.
@@ -35,7 +35,7 @@
 - **Alex:** 
 - **Ivan:** Complete with [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Blockers:
-
+Merged: [#190](https://github.com/ios-course/ironfoudation-team-project/pull/190)
 ***
 
 # 22 June 2023 -  PR: 3 / SP: 3
