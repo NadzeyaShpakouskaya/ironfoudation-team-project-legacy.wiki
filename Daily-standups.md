@@ -3,14 +3,14 @@
 ### Did yesterday:
 - **Nadia:** 
 - **Julia K.:** 
-- **Julia N.:** 
+- **Julia N.:** finished PR for [#114](https://github.com/ios-course/ironfoudation-team-project/issues/114)
 - **Marina:** worked on the [PR 4](https://github.com/ios-course/simple-network-service/pull/4).
 - **Alex:**
 - **Ivan:** 
 ### Will do today:
 - **Nadia:** 
 - **Julia K.:** 
-- **Julia N.:** 
+- **Julia N.:** work on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124)
 - **Marina:** merge [PR 4](https://github.com/ios-course/simple-network-service/pull/4).
 - **Alex:**
 - **Ivan:** 
