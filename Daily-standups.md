@@ -1,4 +1,23 @@
-# 26 June 2023 -  PR: / SP: 
+# 27 June 2023 -  PR: / SP: 
+
+### Did yesterday:
+- **Nadia:** 
+- **Julia K.:** 
+- **Julia N.:** 
+- **Marina:** 
+- **Alex:**
+- **Ivan:** Worked on `Request` object for NetworkService [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
+### Will do today:
+- **Nadia:** 
+- **Julia K.:** 
+- **Julia N.:** 
+- **Marina:** 
+- **Alex:**
+- **Ivan:** Complete with [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
+### Blockers: [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
+
+***
+# 26 June 2023 -  PR: 0 / SP: 
 
 ### Did yesterday:
 - **Nadia:** 
