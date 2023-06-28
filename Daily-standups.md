@@ -4,7 +4,7 @@
 - **Nadia:** 
 - **Julia K.:** 
 - **Julia N.:** 
-- **Marina:**
+- **Marina:** merge [PR 4](https://github.com/ios-course/simple-network-service/pull/4).
 - **Alex:**
 - **Ivan:** Worked on [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Will do today:
