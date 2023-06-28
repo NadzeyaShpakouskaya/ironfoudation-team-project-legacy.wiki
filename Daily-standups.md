@@ -11,7 +11,7 @@
 - **Nadia:** 
 - **Julia K.:** 
 - **Julia N.:** 
-- **Marina:** merge [PR 4](https://github.com/ios-course/simple-network-service/pull/4).
+- **Marina:** 
 - **Alex:**
 - **Ivan:** Complete with [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132). Help with obfuscator to Alex.
 ### Blockers: [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
