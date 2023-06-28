@@ -1,9 +1,9 @@
 ## Sprints
 ### Sprint #7
 
-**Date:** 16.06.23, 08.00 GMT+3 - 27.06.23, 08.00 GMT+3
+**Date:** 16.06.23, 08.00 GMT+3 - 30.06.23, 17.00 GMT+3
 
-**Main goal:**  Add the ability for pet owners to get real (actual) information about pet sitters, which was added by petsitters on their own.
+**Main goal:**  Add the ability for pet owners to get real (actual) information about pet sitters, which was added by pet sitters on their own.
 
 **Story points: 29**
 
