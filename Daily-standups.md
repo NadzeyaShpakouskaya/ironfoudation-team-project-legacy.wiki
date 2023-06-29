@@ -5,14 +5,14 @@
 - **Julia K.:** 
 - **Julia N.:** 
 - **Marina:** merge [PR 4](https://github.com/ios-course/simple-network-service/pull/4).
-- **Alex:**
+- **Alex:** Worked on [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124).
 - **Ivan:** Worked on [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Will do today:
 - **Nadia:** 
 - **Julia K.:** 
 - **Julia N.:** 
 - **Marina:** 
-- **Alex:**
+- **Alex:** work on [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124)
 - **Ivan:** Complete with [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132). Help with obfuscator to Alex.
 ### Blockers: [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 
@@ -23,14 +23,14 @@
 - **Julia K.:** 
 - **Julia N.:** 
 - **Marina:** worked on the [PR 4](https://github.com/ios-course/simple-network-service/pull/4), code review.
-- **Alex:**
+- **Alex:** Worked on [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124).
 - **Ivan:** Worked on `Request` object for NetworkService [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Will do today:
 - **Nadia:** 
 - **Julia K.:** 
 - **Julia N.:** 
 - **Marina:** merge [PR 4](https://github.com/ios-course/simple-network-service/pull/4).
-- **Alex:**
+- **Alex:** work on [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124)
 - **Ivan:** Complete with [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Blockers: [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 
@@ -42,14 +42,14 @@
 - **Julia K.:** 
 - **Julia N.:** finished PR for [#114](https://github.com/ios-course/ironfoudation-team-project/issues/114)
 - **Marina:** worked on the [PR 4](https://github.com/ios-course/simple-network-service/pull/4).
-- **Alex:**
+- **Alex:** Worked on [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124).
 - **Ivan:** Worked on `Request` object for NetworkService [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Will do today:
 - **Nadia:** 
 - **Julia K.:** 
 - **Julia N.:** work on task [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124)
 - **Marina:** merge [PR 4](https://github.com/ios-course/simple-network-service/pull/4).
-- **Alex:**
+- **Alex:** work on [#124](https://github.com/ios-course/ironfoudation-team-project/issues/124)
 - **Ivan:** Complete with [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 ### Blockers: [#132](https://github.com/ios-course/ironfoudation-team-project/issues/132).
 
