@@ -9,3 +9,5 @@
 [Sprint log](https://github.com/ios-course/ironfoudation-team-project/wiki/Sprint-log)
 
 [Retro](https://github.com/ios-course/ironfoudation-team-project/wiki/Retro-meetings)
+
+[Obfuscator guide](https://github.com/ios-course/ironfoudation-team-project/wiki/Obfuscator-guide)
