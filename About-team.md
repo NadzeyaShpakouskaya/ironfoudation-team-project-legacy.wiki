@@ -55,3 +55,7 @@
    - minimum two approvals;
    - all conversations should be closed (resolved) after exhaustive discussion.
 
+6. Code formatting
+* Use Swiftlint and Swiftformat to format the code that you provide for review. The configuration files with our team rules for these tools are already in the root directory of the project.
+* You can turn off the Swiftlint's `force_unwrapping` rule for some files in the test target to avoid usage of ugly `try XCTUnwrap` syntax and auxiliary constructs such as `if let`, `guard let` to get unwrapped value. To do that you can use comment `// swiftlint:disable force_unwrapping`. For more information see [the link](https://github.com/realm/SwiftLint#disable-rules-in-code).
+
